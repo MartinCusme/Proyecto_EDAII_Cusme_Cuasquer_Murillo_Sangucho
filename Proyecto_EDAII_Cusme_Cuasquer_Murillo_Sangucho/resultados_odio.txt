@@ -1,0 +1,1352 @@
+=== RESULTADOS DE DETECCIÓN DE ODIO ===
+
+ID: 1
+Mensaje de Entrada:  3 doritos después... "Chicharito se disculpa" 🤣🤣🤣🤣
+Patrón Buscado: IA-Negativo (99.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.74%
+--------------------------------------------------
+
+ID: 2
+Mensaje de Entrada:  No entiendo dónde está lo malo que según dice ??
+Patrón Buscado: IA-Negativo (99.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.76%
+--------------------------------------------------
+
+ID: 3
+Mensaje de Entrada:  ser lideradas por un hombre... jajajajaja. las mujeres valen y se valen x si mismas no necesitan ser lideradas x nadie por qué desde que nacieron son líderes. arriba las mujeres!!!!
+Patrón Buscado: IA-Negativo (81.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 81.19%
+--------------------------------------------------
+
+ID: 4
+Mensaje de Entrada:  Mi esposo dijo que comprendía el mensaje del Chicharito pero lo mandé a limpiar y se le pasó 🥰
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.15%
+--------------------------------------------------
+
+ID: 5
+Mensaje de Entrada:  Una mujer de verdad estará de acuerdo contigo 🙏🏻🌻🫶🏻🥰
+Patrón Buscado: IA-Negativo (79.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 79.17%
+--------------------------------------------------
+
+ID: 6
+Mensaje de Entrada:  Y cuál es la polémica ?
+Patrón Buscado: IA-Negativo (97.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.60%
+--------------------------------------------------
+
+ID: 7
+Mensaje de Entrada:  Pero en que siglo vive este hombre?🫠
+Patrón Buscado: IA-Negativo (96.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.09%
+--------------------------------------------------
+
+ID: 8
+Mensaje de Entrada:  y jugar fútbol no te gusta?
+Patrón Buscado: IA-Negativo (98.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.34%
+--------------------------------------------------
+
+ID: 9
+Mensaje de Entrada:  Decídete mijo le tiras a todo menos a la portería
+Patrón Buscado: IA-Negativo (77.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 77.64%
+--------------------------------------------------
+
+ID: 10
+Mensaje de Entrada:  "limpiando" JAJAJAJAJAJAJAJAJA
+Patrón Buscado: IA-Negativo (99.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.47%
+--------------------------------------------------
+
+ID: 11
+Mensaje de Entrada:  Chicharito haciendo de todo menos metiendo goles ⚽️
+Patrón Buscado: IA-Negativo (81.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 81.62%
+--------------------------------------------------
+
+ID: 12
+Mensaje de Entrada:  Aprendan de Chicharito que tiene un matrimonio bien exitoso. 😂
+Patrón Buscado: IA-Negativo (99.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.26%
+--------------------------------------------------
+
+ID: 13
+Mensaje de Entrada:  no le veo lo malo? dónde está lo malo?
+Patrón Buscado: IA-Negativo (99.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.78%
+--------------------------------------------------
+
+ID: 14
+Mensaje de Entrada:  No ya enserió, que fue lo malo que dijo?🧐
+Patrón Buscado: IA-Negativo (99.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.75%
+--------------------------------------------------
+
+ID: 15
+Mensaje de Entrada:  yo soy mujer y no veo nada de malo en su mensaje estoy de acuerdo con el
+Patrón Buscado: IA-Negativo (75.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 75.07%
+--------------------------------------------------
+
+ID: 16
+Mensaje de Entrada:  weeeey pero DIJO LA VERDAD. DIOS MIO
+Patrón Buscado: IA-Negativo (99.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.95%
+--------------------------------------------------
+
+ID: 17
+Mensaje de Entrada:  Ora que nosotras somos responsables de sus masculinidades ahora 💀
+Patrón Buscado: IA-Negativo (82.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 82.12%
+--------------------------------------------------
+
+ID: 18
+Mensaje de Entrada:  No te preocupes si las mujeres estamos fracasando para ti , siempre esta la opcion d salir con hombres , ellos si t idolatran
+Patrón Buscado: IA-Negativo (97.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.34%
+--------------------------------------------------
+
+ID: 19
+Mensaje de Entrada:  neta x esto se enojan ? JAJAJAJAJAJA
+Patrón Buscado: IA-Negativo (90.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 90.01%
+--------------------------------------------------
+
+ID: 20
+Mensaje de Entrada:  Hay mijo traes puro sueño 😂
+Patrón Buscado: IA-Negativo (98.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.60%
+--------------------------------------------------
+
+ID: 21
+Mensaje de Entrada:  Se les cae el cabello y empiezan con sus cosas 😂
+Patrón Buscado: IA-Negativo (78.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 78.84%
+--------------------------------------------------
+
+ID: 22
+Mensaje de Entrada:  las mujeres de verdad sabemos que dijo solo la verdad.✨
+Patrón Buscado: IA-Negativo (92.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 92.82%
+--------------------------------------------------
+
+ID: 23
+Mensaje de Entrada:  honrar la masculinidad?
+Patrón Buscado: IA-Negativo (99.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.18%
+--------------------------------------------------
+
+ID: 24
+Mensaje de Entrada:  Y según tu las mujeres tenemos que estar en la casa limpiando???
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.24%
+--------------------------------------------------
+
+ID: 25
+Mensaje de Entrada:  se imaginan cómo fue que planeó sentarse a grabar su reflexión del día? Jajsjajsja
+Patrón Buscado: IA-Negativo (86.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 86.18%
+--------------------------------------------------
+
+ID: 26
+Mensaje de Entrada:  Juega fútbol, que esperaban?
+Patrón Buscado: IA-Negativo (96.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.84%
+--------------------------------------------------
+
+ID: 27
+Mensaje de Entrada:  Hoy barrí y me sentí más femenina gracias chicharo 🙏
+Patrón Buscado: IA-Negativo (95.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 94.98%
+--------------------------------------------------
+
+ID: 28
+Mensaje de Entrada:  No gracias, no quiero que me lidere nadie🤙👍
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.25%
+--------------------------------------------------
+
+ID: 29
+Mensaje de Entrada:  liderada por un hombre ?? no deberían ser un equipo??? 🫩🤌🏼🤌🏼🤌🏼
+Patrón Buscado: IA-Negativo (99.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.66%
+--------------------------------------------------
+
+ID: 30
+Mensaje de Entrada:  el jura que la rompió
+Patrón Buscado: IA-Negativo (91.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.93%
+--------------------------------------------------
+
+ID: 31
+Mensaje de Entrada:  Claro que las nuevas generaciones no están aptas para entender este mensaje.
+Patrón Buscado: IA-Negativo (86.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 86.09%
+--------------------------------------------------
+
+ID: 32
+Mensaje de Entrada:  alguien sabe el motivo del porqué dijo eso? osea, simplemente se levantó y dijo "necesito decir esto"?😅
+Patrón Buscado: IA-Negativo (98.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.53%
+--------------------------------------------------
+
+ID: 33
+Mensaje de Entrada:  Pues la verdad no veo donde está la ofensa o discriminación a las mujeres.
+Patrón Buscado: IA-Negativo (97.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.71%
+--------------------------------------------------
+
+ID: 34
+Mensaje de Entrada:  el chicharito le tira a todos menos a la porteria
+Patrón Buscado: IA-Negativo (81.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 81.59%
+--------------------------------------------------
+
+ID: 35
+Mensaje de Entrada:  Interesante cuando mi esposo termine de lavar los platos se lo voy a poner para que nos riamos los dos.
+Patrón Buscado: IA-Negativo (89.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.28%
+--------------------------------------------------
+
+ID: 36
+Mensaje de Entrada:  las mujeres limpiamos, mantenemos, trabajamos, amamos, y ni así están satisfechos,
+Patrón Buscado: IA-Negativo (97.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.04%
+--------------------------------------------------
+
+ID: 37
+Mensaje de Entrada:  y meter goles no sabés??
+Patrón Buscado: IA-Negativo (98.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.68%
+--------------------------------------------------
+
+ID: 38
+Mensaje de Entrada:  Yo no me sentí ofendida. Tienen toda la razón.
+Patrón Buscado: IA-Negativo (98.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.80%
+--------------------------------------------------
+
+ID: 39
+Mensaje de Entrada:  Apoyo al Chicharito no a la sensura.
+Patrón Buscado: IA-Negativo (93.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 93.82%
+--------------------------------------------------
+
+ID: 40
+Mensaje de Entrada:  mentiras no dijo 👏🏽👏🏽👏🏽👏🏽👏🏽
+Patrón Buscado: IA-Negativo (98.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.74%
+--------------------------------------------------
+
+ID: 41
+Mensaje de Entrada:  Masculinidad? Si hay tantos niños creciendo sin padre, eso es ser muy MASCULINO🙄
+Patrón Buscado: IA-Negativo (97.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.41%
+--------------------------------------------------
+
+ID: 42
+Mensaje de Entrada:  muchos no están preparados para escuchar este mensaje solo los inteligentes lo van a entender el resto hará polémica que buen mensaje la verdad🏌🏾
+Patrón Buscado: IA-Negativo (97.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.88%
+--------------------------------------------------
+
+ID: 43
+Mensaje de Entrada:  es importante no dar tantos cabezazos al balón 💀
+Patrón Buscado: IA-Negativo (96.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.74%
+--------------------------------------------------
+
+ID: 44
+Mensaje de Entrada:  💪 muy bien dicho Chicharito 💪 tu dices cosas chingonas
+Patrón Buscado: IA-Negativo (96.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.52%
+--------------------------------------------------
+
+ID: 45
+Mensaje de Entrada:  Fuimos muy duras con el temach
+Patrón Buscado: IA-Negativo (94.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 94.69%
+--------------------------------------------------
+
+ID: 46
+Mensaje de Entrada:  No veo la ofensa, hasta dónde iremos a llegar???
+Patrón Buscado: IA-Negativo (99.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.77%
+--------------------------------------------------
+
+ID: 47
+Mensaje de Entrada:  jajajaja y donde está la ofensa jajaaja ?
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.22%
+--------------------------------------------------
+
+ID: 48
+Mensaje de Entrada:  Chicharito tirando a todos lados menos a la portería jajajajajajajajjajajajjajajajaja
+Patrón Buscado: IA-Negativo (94.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 94.47%
+--------------------------------------------------
+
+ID: 49
+Mensaje de Entrada:  Eso lo dice un hombre que no tiene energía masculina porque el que la tiene no necesita pedir nada
+Patrón Buscado: IA-Negativo (98.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.57%
+--------------------------------------------------
+
+ID: 50
+Mensaje de Entrada:  1/2 bacardi y 5 cocas??
+Patrón Buscado: IA-Negativo (99.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.52%
+--------------------------------------------------
+
+ID: 51
+Mensaje de Entrada:  vine por que queria saber porque lo estan crucificando y no le veo nada de malo a su mensaje al contrario tiene razon somos responsables de educar par
+Patrón Buscado: IA-Negativo (89.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.73%
+--------------------------------------------------
+
+ID: 52
+Mensaje de Entrada:  En qué comento atacó alas mujeres como lo dicen la verdad la sociedad cada vez está más cerrada y no saben escuchar ...estoy de acuerdo contigo y Ami ninguna feminista me representa
+Patrón Buscado: IA-Negativo (96.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.11%
+--------------------------------------------------
+
+ID: 53
+Mensaje de Entrada:  Yo si entiendo tu concepto, están distorsionando el empoderamiento femenino. Pero la sociedad no está preparada para esta conversación 💬
+Patrón Buscado: IA-Negativo (89.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 88.96%
+--------------------------------------------------
+
+ID: 54
+Mensaje de Entrada:  Jajajaja Dios como destruir tu carrera en un video
+Patrón Buscado: IA-Negativo (94.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 94.09%
+--------------------------------------------------
+
+ID: 55
+Mensaje de Entrada:  Chicharito queriendo resolver todo menos sus problemas capilares 😂
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.17%
+--------------------------------------------------
+
+ID: 56
+Mensaje de Entrada:  la cara de incomodidad de la gorra🥺
+Patrón Buscado: IA-Negativo (97.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.24%
+--------------------------------------------------
+
+ID: 57
+Mensaje de Entrada:  Que clase de Temach es este? JAJAJA
+Patrón Buscado: IA-Negativo (91.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.72%
+--------------------------------------------------
+
+ID: 58
+Mensaje de Entrada:  la verdad duele, es normal ver a tantas escribir...
+Patrón Buscado: IA-Negativo (96.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.04%
+--------------------------------------------------
+
+ID: 59
+Mensaje de Entrada:  A la gente no le gusta que le digan la verdad
+Patrón Buscado: IA-Negativo (98.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.33%
+--------------------------------------------------
+
+ID: 60
+Mensaje de Entrada:  Did he reallly just say that
+Patrón Buscado: IA-Negativo (98.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.94%
+--------------------------------------------------
+
+ID: 61
+Mensaje de Entrada:  Que dice que dice jajajajajajaaa
+Patrón Buscado: IA-Negativo (89.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.12%
+--------------------------------------------------
+
+ID: 62
+Mensaje de Entrada:  Gracias ahorita me pondré a barrer 🥰🙏
+Patrón Buscado: IA-Negativo (97.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.56%
+--------------------------------------------------
+
+ID: 63
+Mensaje de Entrada:  tiene la boca llena de razón,pero las feministas no estan preparadas para este mensaje!!
+Patrón Buscado: IA-Negativo (82.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 82.22%
+--------------------------------------------------
+
+ID: 64
+Mensaje de Entrada:  ese es tu ídolo? porque el mío si 💪
+Patrón Buscado: IA-Negativo (95.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.63%
+--------------------------------------------------
+
+ID: 65
+Mensaje de Entrada:  Que casualidad que todos los comentarios apoyándolo son de puros hombres jajaja
+Patrón Buscado: IA-Negativo (92.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 92.29%
+--------------------------------------------------
+
+ID: 66
+Mensaje de Entrada:  muajaja lo bueno que soy lesbiana
+Patrón Buscado: IA-Negativo (96.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.81%
+--------------------------------------------------
+
+ID: 67
+Mensaje de Entrada:  vivimos en una realidad donde si una mujer gana más qué un hombre, no tiene feminidad?
+Patrón Buscado: IA-Negativo (98.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.97%
+--------------------------------------------------
+
+ID: 68
+Mensaje de Entrada:  nos quieren ver limpiando, eso es felizidad?
+Patrón Buscado: IA-Negativo (98.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.67%
+--------------------------------------------------
+
+ID: 69
+Mensaje de Entrada:  Es fuerte pero es real aun que a muchos les duela 👏👏👏
+Patrón Buscado: IA-Negativo (84.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 84.89%
+--------------------------------------------------
+
+ID: 70
+Mensaje de Entrada:  Ay vv te metes en todo y no la metes en la portería
+Patrón Buscado: IA-Negativo (95.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.84%
+--------------------------------------------------
+
+ID: 71
+Mensaje de Entrada:  In all seriousness, what did he say wrong?
+Patrón Buscado: IA-Negativo (96.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.83%
+--------------------------------------------------
+
+ID: 72
+Mensaje de Entrada:  El chicharito haciendo de todo menos ser buen jugador 🫤💀
+Patrón Buscado: IA-Negativo (92.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 92.35%
+--------------------------------------------------
+
+ID: 73
+Mensaje de Entrada:  Wey tu ponte a tratar de salvar tu carrera, que está en decadencia desde que empezó 😭
+Patrón Buscado: IA-Negativo (96.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.49%
+--------------------------------------------------
+
+ID: 74
+Mensaje de Entrada:  pero que dijo de malo?🤨
+Patrón Buscado: IA-Negativo (98.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.71%
+--------------------------------------------------
+
+ID: 75
+Mensaje de Entrada:  yo ya tengo a mi chicharito en casa. soy LIDERADA por un hombre que vale oro🥰🥰.
+Patrón Buscado: IA-Negativo (92.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 92.72%
+--------------------------------------------------
+
+ID: 76
+Mensaje de Entrada: -5 minutos despues JAJAJAJAJAJAJAJAJA
+Patrón Buscado: IA-Negativo (99.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.99%
+--------------------------------------------------
+
+ID: 77
+Mensaje de Entrada:  Debería dedicarse a otra cosa, su fuerte no es pensar.
+Patrón Buscado: IA-Negativo (98.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.54%
+--------------------------------------------------
+
+ID: 78
+Mensaje de Entrada:  Muchos dicen chicharito haciendo todo menos goles
+Patrón Buscado: IA-Negativo (78.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 78.02%
+--------------------------------------------------
+
+ID: 79
+Mensaje de Entrada: Las hizo arderse. 🔥
+Patrón Buscado: IA-Negativo (96.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.24%
+--------------------------------------------------
+
+ID: 80
+Mensaje de Entrada:  Ponteee a jugar weyyyy
+Patrón Buscado: IA-Negativo (92.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 92.42%
+--------------------------------------------------
+
+ID: 81
+Mensaje de Entrada:  Y si la mujer es la que mantiene al hombre??
+Patrón Buscado: IA-Negativo (97.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.80%
+--------------------------------------------------
+
+ID: 82
+Mensaje de Entrada:  y lo malo? pq tanto hate a el?
+Patrón Buscado: IA-Negativo (99.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.86%
+--------------------------------------------------
+
+ID: 83
+Mensaje de Entrada:  Todas las feministas se prendieron 🤣🤣🤣🤣🤣
+Patrón Buscado: IA-Negativo (98.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.33%
+--------------------------------------------------
+
+ID: 84
+Mensaje de Entrada:  Chicharito dejo de tirar balones a la portería y comenzó a tirar factos.
+Patrón Buscado: IA-Negativo (95.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.55%
+--------------------------------------------------
+
+ID: 85
+Mensaje de Entrada:  Quién iba a pensar que El Chicharito era seguidor del Temach. 🙄
+Patrón Buscado: IA-Negativo (77.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 77.86%
+--------------------------------------------------
+
+ID: 86
+Mensaje de Entrada:  la pluma le da el toque
+Patrón Buscado: IA-Negativo (99.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.17%
+--------------------------------------------------
+
+ID: 87
+Mensaje de Entrada:  "permitirse ser lideradas por un hombre" JAJAJAJAJAJAJAJAJAJAJAJAJAJAAJJAJAJAJAJAJJAJAJAJJAJAJAJJAJAJAJJAJAJAJAJAJJAJAJAJAJJA
+Patrón Buscado: IA-Negativo (98.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.35%
+--------------------------------------------------
+
+ID: 88
+Mensaje de Entrada:  La sociedad no está lista para el mensaje de chicharito. Está tan quebrada y dañada, que solo podemos interpretar desde la condicion y la herida.
+Patrón Buscado: IA-Negativo (98.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.14%
+--------------------------------------------------
+
+ID: 89
+Mensaje de Entrada:  solo dice la verdad, el hombre es la cabeza de la familia, hoy en día somos las mujeres que cargamos con todas las responsabilidades por hombre tibios
+Patrón Buscado: IA-Negativo (76.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 76.02%
+--------------------------------------------------
+
+ID: 90
+Mensaje de Entrada:  Bueno, si tienen como mantener a esta reina cumplo con lo que dice este men 🤗
+Patrón Buscado: IA-Negativo (82.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 82.05%
+--------------------------------------------------
+
+ID: 91
+Mensaje de Entrada:  te apoyo chicharito quien no entienda que trabajen en sus carencias emocionales porque no hablas de lo material sino en la verdadera igualdad..
+Patrón Buscado: IA-Negativo (97.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.19%
+--------------------------------------------------
+
+ID: 92
+Mensaje de Entrada:  Llévense al chicharito y regresen a Ozzy 🥺
+Patrón Buscado: IA-Negativo (97.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.28%
+--------------------------------------------------
+
+ID: 93
+Mensaje de Entrada:  pues yo no le veo lo machista y discúlpenme kienes se sienten ofendidas pero el mensaje es claro le habla a los hombres también debemos aprender a desempeñar nuestro papel y kisas si el mundo mejore
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.23%
+--------------------------------------------------
+
+ID: 94
+Mensaje de Entrada:  Que dijo de malo? No entiendo por qué tanto escándalo
+Patrón Buscado: IA-Negativo (99.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.30%
+--------------------------------------------------
+
+ID: 95
+Mensaje de Entrada:  Soy de esas mujeres que estamos de lado de Chicharito . Queremos la masculinidad en nuestra vida no hombres débiles y sumisos . Yo sí quiero compartir el cielo con un verdadero hombre !!
+Patrón Buscado: IA-Negativo (82.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 82.64%
+--------------------------------------------------
+
+ID: 96
+Mensaje de Entrada:  Limpiando !!! 😆😆😆😆😆😆
+Patrón Buscado: IA-Negativo (99.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.54%
+--------------------------------------------------
+
+ID: 97
+Mensaje de Entrada:  siiiii kiero ser una mantenida ya me cansé de trabajar
+Patrón Buscado: IA-Negativo (95.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.83%
+--------------------------------------------------
+
+ID: 98
+Mensaje de Entrada:  No dijo nada feo, creo que fue increíble ❤️
+Patrón Buscado: IA-Negativo (99.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.08%
+--------------------------------------------------
+
+ID: 99
+Mensaje de Entrada: blindersxfr:
+Patrón Buscado: IA-Negativo (99.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.81%
+--------------------------------------------------
+
+ID: 100
+Mensaje de Entrada:  Él no dijo nada malo.
+Patrón Buscado: IA-Negativo (99.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.60%
+--------------------------------------------------
+
+ID: 101
+Mensaje de Entrada: Y que las mujeres no están por debajo, sino a nuestro lado, acompañando ese liderazgo
+Patrón Buscado: IA-Negativo (95.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.69%
+--------------------------------------------------
+
+ID: 102
+Mensaje de Entrada:  Y porque el que graba no hace nada 😳
+Patrón Buscado: IA-Negativo (97.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.16%
+--------------------------------------------------
+
+ID: 103
+Mensaje de Entrada:  Cuando ves a tantas dolidas en comentarios es que de verdad SI DIJO PUROS FACTOOOS
+Patrón Buscado: IA-Negativo (91.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.00%
+--------------------------------------------------
+
+ID: 104
+Mensaje de Entrada:  Por qué se ha normalizado que hablen?
+Patrón Buscado: IA-Negativo (93.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 93.87%
+--------------------------------------------------
+
+ID: 105
+Mensaje de Entrada:  volvió a su prime💀
+Patrón Buscado: IA-Negativo (81.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 81.28%
+--------------------------------------------------
+
+ID: 106
+Mensaje de Entrada:  vete a echar un sueño chicharo y sirve de algo que para la portería ya no
+Patrón Buscado: IA-Negativo (93.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 93.84%
+--------------------------------------------------
+
+ID: 107
+Mensaje de Entrada:  Solo escucharon limpiando y ya todas ofendidas 😂😂😂
+Patrón Buscado: IA-Negativo (96.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.49%
+--------------------------------------------------
+
+ID: 108
+Mensaje de Entrada:  Chicharito, SOS un héroe broh 💪
+Patrón Buscado: IA-Negativo (98.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.75%
+--------------------------------------------------
+
+ID: 109
+Mensaje de Entrada:  No le tengas miedo a ser pelón 😌
+Patrón Buscado: IA-Negativo (99.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.24%
+--------------------------------------------------
+
+ID: 110
+Mensaje de Entrada:  Pues no dijo nada mal !!! El problema es que no observan donde deben observar ni escuchar lo que deben escuchar
+Patrón Buscado: IA-Negativo (99.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.67%
+--------------------------------------------------
+
+ID: 111
+Mensaje de Entrada:  El chicharito en todos lados, menos metiendo goles 😍😍😍
+Patrón Buscado: IA-Negativo (78.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 78.83%
+--------------------------------------------------
+
+ID: 112
+Mensaje de Entrada:  tiene razón el.feminismo acabo con el hombre y familia la pareja , no dijo nada malo
+Patrón Buscado: IA-Negativo (97.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.27%
+--------------------------------------------------
+
+ID: 113
+Mensaje de Entrada:  El mundo no está preparado para este mensaje
+Patrón Buscado: IA-Negativo (90.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 90.56%
+--------------------------------------------------
+
+ID: 114
+Mensaje de Entrada:  pero este tío de que va JAJAJAJAJAJAJAJAJAJAJAJJAJJAJJA
+Patrón Buscado: IA-Negativo (75.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 75.39%
+--------------------------------------------------
+
+ID: 115
+Mensaje de Entrada:  Chicharito se quejan porque les pides que inviten la cena… critícalos a ellos
+Patrón Buscado: IA-Negativo (91.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.54%
+--------------------------------------------------
+
+ID: 116
+Mensaje de Entrada:  no le veo nada de malo...pedimos un hombre bueno, trabajador etc etc....y nosotras damos lo mismo?? yo no le veo nada de malo.
+Patrón Buscado: IA-Negativo (99.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.81%
+--------------------------------------------------
+
+ID: 117
+Mensaje de Entrada:  esas no eran las palabras wey
+Patrón Buscado: IA-Negativo (99.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.98%
+--------------------------------------------------
+
+ID: 118
+Mensaje de Entrada:  tiene razón Chicharito que es eso de querer parecerse a un hombre, yo soy feliz en mi rol de mujer de esposa y madre .
+Patrón Buscado: IA-Negativo (83.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 83.63%
+--------------------------------------------------
+
+ID: 119
+Mensaje de Entrada:  no pego como futbolista menos como consejero😅
+Patrón Buscado: IA-Negativo (89.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.65%
+--------------------------------------------------
+
+ID: 120
+Mensaje de Entrada:  Tantos idiomas y chicharito decidió hablar con la verdad 👏
+Patrón Buscado: IA-Negativo (95.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.57%
+--------------------------------------------------
+
+ID: 121
+Mensaje de Entrada:  Cuando tenía 10 años dije que el Chicharito era mi idolo y no me equivoqué 🫂
+Patrón Buscado: IA-Negativo (95.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.41%
+--------------------------------------------------
+
+ID: 122
+Mensaje de Entrada:  soy muy mujer y tienes toda la razón Chicharito te apoyo ... tanto el hombre como nosotras las mujeres tenemos que agarrar lo que a cada uno nos corresponde en pareja ✌️✌️
+Patrón Buscado: IA-Negativo (91.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.33%
+--------------------------------------------------
+
+ID: 123
+Mensaje de Entrada:  AJAJAJAJA NOS MENTABA LA MADRE
+Patrón Buscado: IA-Negativo (93.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 93.31%
+--------------------------------------------------
+
+ID: 124
+Mensaje de Entrada:  Es que como ya no la arma en el campo, tiene que buscar la manera en que hablen de él JAJJA
+Patrón Buscado: IA-Negativo (96.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.58%
+--------------------------------------------------
+
+ID: 125
+Mensaje de Entrada:  Soy mujer y no veo nada malo en lo que dice
+Patrón Buscado: IA-Negativo (89.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.17%
+--------------------------------------------------
+
+ID: 126
+Mensaje de Entrada: chicharito ❌️brincos dieras ✔️
+Patrón Buscado: IA-Negativo (99.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.30%
+--------------------------------------------------
+
+ID: 127
+Mensaje de Entrada:  El chicharito x el temach 💜🗣️mis papis
+Patrón Buscado: IA-Negativo (89.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 89.84%
+--------------------------------------------------
+
+ID: 128
+Mensaje de Entrada:  Una sola palabra lo acabó (Para las haraganas) "Limpia". No pasa nada, Chicharito. Excelente mensaje. 👌🏽
+Patrón Buscado: IA-Negativo (99.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.36%
+--------------------------------------------------
+
+ID: 129
+Mensaje de Entrada:  que lastimas que no entienda el mensajes ,una cosa es la igualdad de género 😊 y otra su idea feminista 😌
+Patrón Buscado: IA-Negativo (97.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.55%
+--------------------------------------------------
+
+ID: 130
+Mensaje de Entrada:  Woooooooww 😳 duele hasta escucharlo
+Patrón Buscado: IA-Negativo (97.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.57%
+--------------------------------------------------
+
+ID: 131
+Mensaje de Entrada:  It pisses me off that he says this when he’s cheated constantly and turned into whatever he did
+Patrón Buscado: IA-Negativo (99.3%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.28%
+--------------------------------------------------
+
+ID: 132
+Mensaje de Entrada:  jajajajajajaja por esto lo funaron??? ajajjajaajaja es cierto que no todas las palabras fueron las más acertadas pero solo se atacaron por unas frases y no todo el mensaje completo 🤣🤣🤣🤣🤣
+Patrón Buscado: IA-Negativo (98.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.71%
+--------------------------------------------------
+
+ID: 133
+Mensaje de Entrada:  Chicharito para la comisión de cosas que no nos importan
+Patrón Buscado: IA-Negativo (78.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 78.84%
+--------------------------------------------------
+
+ID: 134
+Mensaje de Entrada:  no lo puedo creer, perdón por tener sueños y aspiraciones como mujer chicharito 😭😭 no se que me pasa, no se porque tengo interés y ambiciones, no podré dormir por haberte fallado 💔💔💔💔💔
+Patrón Buscado: IA-Negativo (99.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.96%
+--------------------------------------------------
+
+ID: 135
+Mensaje de Entrada:  No le tengas miedo a meter un gol, para que gane tu equipo ✨ Pero porfis, evita los golpes con la cabeza, ya te hicieron mucho daño. 😘
+Patrón Buscado: IA-Negativo (97.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.90%
+--------------------------------------------------
+
+ID: 136
+Mensaje de Entrada:  deja tú que el esté diciendo esas cosas, que incómodo pal que graba jajsjsja 💀💀💀
+Patrón Buscado: IA-Negativo (98.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.95%
+--------------------------------------------------
+
+ID: 137
+Mensaje de Entrada:  wey fluye 🥀
+Patrón Buscado: IA-Negativo (98.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.11%
+--------------------------------------------------
+
+ID: 138
+Mensaje de Entrada:  se debe de amar, cuidar, honrar. de ambas partes
+Patrón Buscado: IA-Negativo (79.6%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 79.62%
+--------------------------------------------------
+
+ID: 139
+Mensaje de Entrada:  Interesante.. a ti te debería de doler que no haz metido goles en mucho tiempo 😐
+Patrón Buscado: IA-Negativo (97.1%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.06%
+--------------------------------------------------
+
+ID: 140
+Mensaje de Entrada:  por qué se atacan yo entiendo el msjs que quiso dar el Chicharito
+Patrón Buscado: IA-Negativo (86.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 86.51%
+--------------------------------------------------
+
+ID: 141
+Mensaje de Entrada:  No veo lo malo de lo que dijo, tiene razón
+Patrón Buscado: IA-Negativo (98.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.18%
+--------------------------------------------------
+
+ID: 142
+Mensaje de Entrada:  ellas decían ningún millonario decía esas cosas 💀 Chicharito ✅ calladon de boca les dió
+Patrón Buscado: IA-Negativo (95.9%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 95.95%
+--------------------------------------------------
+
+ID: 143
+Mensaje de Entrada:  y dónde está lo malo q se supone q dijo🤔 para mí como mujer no m siento ofendida sino todo lo contrario 👏👏👏
+Patrón Buscado: IA-Negativo (98.5%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.45%
+--------------------------------------------------
+
+ID: 144
+Mensaje de Entrada:  Ese bato trae el Look del temach
+Patrón Buscado: IA-Negativo (97.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.78%
+--------------------------------------------------
+
+ID: 145
+Mensaje de Entrada:  Creo que fuimos muy crueles con el temach, salió otro peor
+Patrón Buscado: IA-Negativo (98.8%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 98.79%
+--------------------------------------------------
+
+ID: 146
+Mensaje de Entrada:  factos en la factoria 🗿
+Patrón Buscado: IA-Negativo (75.7%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 75.71%
+--------------------------------------------------
+
+ID: 147
+Mensaje de Entrada:  La cara de incomodidad de la camara🥺
+Patrón Buscado: IA-Negativo (97.2%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 97.24%
+--------------------------------------------------
+
+ID: 148
+Mensaje de Entrada:  se tomó muy enserio lo del profeta 😏
+Patrón Buscado: IA-Negativo (96.0%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 96.05%
+--------------------------------------------------
+
+ID: 149
+Mensaje de Entrada:  No dice mentira ni nada incorrecto, el detalle es que no tod@s están listos para hablar de esto. 🤷🏻‍♀️
+Patrón Buscado: IA-Negativo (99.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 99.41%
+--------------------------------------------------
+
+ID: 150
+Mensaje de Entrada:  Osea siento que tuvo buena intención, pero no supo cómo acomodar las palabras....
+Patrón Buscado: IA-Negativo (91.4%)
+¿Detectado? (Sí/No): Sí
+Posición(es): 0
+Algoritmo Usado: IA (DistilBERT)
+Comentario o Error: Contenido negativo detectado por IA con confianza de 91.44%
+--------------------------------------------------
+

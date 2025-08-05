@@ -1,0 +1,2252 @@
+[
+  {
+    "patron_frase": "¿Quién te hizo tanto daño?",
+    "categoria": "Misoginia / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario para invalidar la opinión de una mujer, especialmente si es crítica o feminista, atribuyéndola a un trauma personal en lugar de a un argumento válido."
+  },
+  {
+    "patron_frase": "Sonríe más, te ves más guapa",
+    "categoria": "Misoginia / Control de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario no solicitado que le exige a una mujer modificar su expresión facial para ser más agradable a la vista del espectador, un tipo de control sutil."
+  },
+  {
+    "patron_frase": "Ok, Karen",
+    "categoria": "Edadismo / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término despectivo para descalificar a una mujer (generalmente de mediana edad) que se queja o exige sus derechos, tildándola de exagerada y ridícula."
+  },
+  {
+    "patron_frase": "Se busca una que cocine así",
+    "categoria": "Cosificación / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario en un video (no necesariamente de cocina) que reduce a la mujer a una habilidad doméstica, cosificándola como un objeto a poseer."
+  },
+  {
+    "patron_frase": "Seguro andas en tus días",
+    "categoria": "Misoginia / Invalidación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Descalifica las emociones, opiniones o enojo de una mujer atribuyéndolos a su ciclo menstrual, un ataque misógino para silenciarla."
+  },
+  {
+    "patron_frase": "Las mujeres no son graciosas",
+    "categoria": "Sexismo / Generalización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que niega la capacidad de las mujeres para el humor, reforzando un estereotipo de género dañino."
+  },
+  {
+    "patron_frase": "Eso es de nenas",
+    "categoria": "Ataque a la Masculinidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Usado para avergonzar a un hombre por mostrar emociones, tener ciertos gustos o realizar actividades consideradas 'femeninas'."
+  },
+  {
+    "patron_frase": "Eso es de niñitas",
+    "categoria": "Ataque a la Masculinidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Usado para avergonzar a un hombre por mostrar emociones, tener ciertos gustos o realizar actividades consideradas 'femeninas', reforzando la masculinidad tóxica."
+  },
+  {
+    "patron_frase": "Bonita pero tonta",
+    "categoria": "Misoginia / Insulto Velado",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Un 'cumplido' envenenado que refuerza el estereotipo de que las mujeres bellas carecen de inteligencia."
+  },
+  {
+    "patron_frase": "Dios hizo a Adán y Eva, no a Adán y Esteban",
+    "categoria": "Homofobia Religiosa",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Frase común usada para justificar el odio o la discriminación hacia personas homosexuales utilizando argumentos religiosos."
+  },
+  {
+    "patron_frase": "¿Pero cuál es tu nombre real?",
+    "categoria": "Transfobia / Invalidación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Pregunta invasiva y agresiva dirigida a una persona trans para invalidar su identidad y su nombre elegido (deadnaming)."
+  },
+  {
+    "patron_frase": "Se nota que es hombre",
+    "categoria": "Transfobia / Misgendering",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Comentario dirigido a una mujer trans para atacarla, negando su identidad de género de forma deliberada y violenta."
+  },
+  {
+    "patron_frase": "Qué desperdicio de hombre",
+    "categoria": "Homofobia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que lamenta que un hombre atractivo sea homosexual, tratando su orientación sexual como un defecto o una 'pérdida'."
+  },
+  {
+    "patron_frase": "Qué desperdicio de mujer",
+    "categoria": "Homofobia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que lamenta que una mujer atractiva sea homosexual, tratando su orientación sexual como un defecto o una 'pérdida'."
+  },
+  {
+    "patron_frase": "No dejes que mis hijos vean esto",
+    "categoria": "Homofobia / Pánico Moral",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "'Preocupación' falsa que enmarca el contenido LGTBIQ+ como dañino o inapropiado para niños, buscando censurarlo."
+  },
+  {
+    "patron_frase": "Es solo una fase, ya se te pasará",
+    "categoria": "Invalidación de Identidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Desestimar la orientación sexual o identidad de género de alguien como algo temporal o falso, negando su experiencia."
+  },
+  {
+    "patron_frase": "Pena ajena",
+    "categoria": "Burla por Contenido 'Cringe'",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Sinónimo de 'cringe', utilizado para expresar que el contenido del creador es vergonzoso."
+  },
+  {
+    "patron_frase": "Naco",
+    "categoria": "Clasismo / Racismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto clasista y/o racista (común en México y otros países) para denigrar a alguien por su apariencia, forma de hablar o gustos."
+  },
+  {
+    "patron_frase": "Naca",
+    "categoria": "Clasismo / Racismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Versión femenina del insulto clasista y/o racista 'naco'."
+  },
+  {
+    "patron_frase": "Cholo",
+    "categoria": "Clasismo / Racismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Término despectivo usado en varios países de Latinoamérica para denigrar a personas, a menudo de ascendencia indígena o mestiza."
+  },
+  {
+    "patron_frase": "Grasa",
+    "categoria": "Clasismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto clasista, común en Argentina, para descalificar a alguien por sus gustos considerados de 'mal gusto' o populares."
+  },
+  {
+    "patron_frase": "Se nota que nunca has salido de tu barrio",
+    "categoria": "Clasismo / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insinúa que la persona es ignorante o tiene una perspectiva limitada por su origen socioeconómico."
+  },
+  {
+    "patron_frase": "Pobre pero con celular caro",
+    "categoria": "Clasismo / Aporofobia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Criticar a una persona de bajos recursos por poseer un objeto considerado 'de lujo', cuestionando sus prioridades para humillarla."
+  },
+  {
+    "patron_frase": "Flaco, una sopa y te desarmas",
+    "categoria": "Body Shaming (Delgadez)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Burla dirigida a un hombre delgado, a menudo minimizada como un chiste pero con la intención de avergonzar."
+  },
+  {
+    "patron_frase": "Flaca, se te notan todos los huesos",
+    "categoria": "Body Shaming (Delgadez)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario no solicitado sobre la delgadez de una mujer, disfrazado de observación para criticar su cuerpo."
+  },
+  {
+    "patron_frase": "Estás muy tabla",
+    "categoria": "Body Shaming (Pecho)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario misógino para avergonzar a una mujer por tener pechos pequeños."
+  },
+  {
+    "patron_frase": "Estás muy plana",
+    "categoria": "Body Shaming (Pecho)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario misógino para avergonzar a una mujer por tener pechos pequeños."
+  },
+  {
+    "patron_frase": "Toda operada",
+    "categoria": "Crítica de Apariencia / Misoginia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque a una mujer asumiendo que se ha sometido a cirugías plásticas, buscando invalidar su belleza como 'falsa'."
+  },
+  {
+    "patron_frase": "Puro plástico",
+    "categoria": "Crítica de Apariencia / Misoginia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque a una persona (generalmente mujer) asumiendo que se ha sometido a cirugías plásticas, buscando invalidar su belleza como 'falsa'."
+  },
+  {
+    "patron_frase": "Con razón no tienes novio",
+    "categoria": "Ataque Personal / Culpar a la Víctima",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Asociar una característica física o de personalidad de la creadora con su supuesto fracaso romántico para herir su autoestima."
+  },
+  {
+    "patron_frase": "Con razón no tienes novia",
+    "categoria": "Ataque Personal / Culpar a la Víctima",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Asociar una característica física o de personalidad del creador con su supuesto fracaso romántico para herir su autoestima."
+  },
+  {
+    "patron_frase": "Se te está cayendo el pelo",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalar la pérdida de cabello como un defecto para atacar la apariencia y la confianza de una persona."
+  },
+  {
+    "patron_frase": "Te vas a quedar calvo",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalar la pérdida de cabello como un defecto para atacar la apariencia y la confianza de una persona, especialmente hombres."
+  },
+  {
+    "patron_frase": "Esa nariz no te favorece",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Crítica no solicitada sobre un rasgo facial específico, con la única intención de generar inseguridad."
+  },
+  {
+    "patron_frase": "Yo solo estaba bromeando, no aguantas nada",
+    "categoria": "Gaslighting / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase usada por el acosador para evadir responsabilidad después de un insulto, culpando a la víctima de ser 'demasiado sensible'."
+  },
+  {
+    "patron_frase": "Te lo buscaste",
+    "categoria": "Culpar a la Víctima (Victim Blaming)",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Comentario extremadamente dañino que responsabiliza a la víctima de la agresión o acoso que ha sufrido."
+  },
+  {
+    "patron_frase": "Estás exagerando",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Minimizar la reacción o los sentimientos de una persona ante una situación injusta o dolorosa."
+  },
+  {
+    "patron_frase": "Busca ayuda psiquiátrica",
+    "categoria": "Estigmatización de Salud Mental",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Usar la salud mental como un arma para descalificar la opinión o el estado emocional de alguien, tildándolo de 'loco' o 'loca'."
+  },
+  {
+    "patron_frase": "Ojalá te pase a ti",
+    "categoria": "Incitación al Odio / Amenaza",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Deseo explícito de que el creador sufra un daño, una forma grave de acoso."
+  },
+  {
+    "patron_frase": "Ojalá le pase a tu familia",
+    "categoria": "Incitación al Odio / Amenaza",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Deseo explícito de que los seres queridos del creador sufran un daño, una forma grave y extensiva de acoso."
+  },
+  {
+    "patron_frase": "Cuídate la espalda",
+    "categoria": "Amenaza Velada / Intimidación",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insinuación de una posible agresión física, diseñada para generar miedo y ansiedad en la víctima."
+  },
+  {
+    "patron_frase": "Ya sabemos por dónde te mueves",
+    "categoria": "Doxing / Amenaza de Privacidad",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Amenaza que implica que el acosador conoce las rutinas y lugares que frecuenta la víctima, violando su seguridad."
+  },
+  {
+    "patron_frase": "Te va a caer la funa",
+    "categoria": "Amenaza de Ataque Coordinado",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Advertencia de que se organizará un ataque masivo en redes para dañar la reputación y presencia digital del creador."
+  },
+  {
+    "patron_frase": "Dime 5 canciones si eres tan fan",
+    "categoria": "Gatekeeping de Fandom",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Desafío elitista para poner a prueba la legitimidad de un fan y excluirlo si no cumple con expectativas arbitrarias."
+  },
+  {
+    "patron_frase": "Los gamers de verdad no juegan en móvil",
+    "categoria": "Gatekeeping de Hobby / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificar a alguien por la plataforma o las herramientas que usa para un hobby, creando una jerarquía falsa."
+  },
+  {
+    "patron_frase": "Otaku que no se baña",
+    "categoria": "Estereotipo / Burla por Intereses",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Asociar un hobby (ver anime) con un estereotipo negativo (mala higiene) para ridiculizar a la persona."
+  },
+  {
+    "patron_frase": "Ponte a estudiar",
+    "categoria": "Silenciamiento / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar el contenido del creador, insinuando que está perdiendo el tiempo y no hace nada productivo."
+  },
+  {
+    "patron_frase": "Ponte a trabajar",
+    "categoria": "Silenciamiento / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar el contenido del creador, insinuando que es una persona vaga que no hace nada productivo."
+  },
+  {
+    "patron_frase": "¿Y a quién le importa tu vida?",
+    "categoria": "Menosprecio de Contenido",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario hostil en vlogs o storytimes para hacer sentir al creador que su contenido es irrelevante y aburrido."
+  },
+  {
+    "patron_frase": "Das mil años de cringe",
+    "categoria": "Burla por Contenido 'Cringe'",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Variación de 'das cringe', usada para enfatizar el nivel de vergüenza ajena que supuestamente provoca el video."
+  },
+  {
+    "patron_frase": "Hablas cantando",
+    "categoria": "Xenofobia / Discriminación Lingüística",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Burla del acento o entonación de una persona, a menudo dirigida a nacionalidades específicas para ridiculizarlas."
+  },
+  {
+    "patron_frase": "Indio",
+    "categoria": "Racismo / Clasismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insulto racista y clasista profundamente arraigado en muchos países de habla hispana para denigrar a hombres de ascendencia indígena."
+  },
+  {
+    "patron_frase": "India",
+    "categoria": "Racismo / Clasismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insulto racista y clasista profundamente arraigado en muchos países de habla hispana para denigrar a mujeres de ascendencia indígena."
+  },
+  {
+    "patron_frase": "Regrésate a la selva",
+    "categoria": "Racismo / Deshumanización",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Ataque racista que busca deshumanizar a la persona, asociándola con un estereotipo primitivo y salvaje."
+  },
+  {
+    "patron_frase": "Chairo",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término despectivo (principalmente en México) para descalificar a una persona con ideología de izquierda."
+  },
+  {
+    "patron_frase": "Facho",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término despectivo (abreviación de fascista) para descalificar a una persona con ideología de derecha."
+  },
+  {
+    "patron_frase": "Te arde, ¿verdad?",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para desestimar una crítica o queja, atribuyéndola a la envidia ('ardor') del que comenta."
+  },
+  {
+    "patron_frase": "Mucho texto",
+    "categoria": "Silenciamiento / Burla",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Usado en comentarios o textos largos para descalificar el argumento sin leerlo, implicando que es aburrido o irrelevante."
+  },
+  {
+    "patron_frase": "Luego por qué las matan",
+    "categoria": "Apología de la Violencia / Misoginia",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Comentario extremadamente grave que justifica la violencia feminicida, culpando a la víctima por su comportamiento o forma de vestir."
+  },
+  {
+    "patron_frase": "Cancelado",
+    "categoria": "Cultura de la Cancelación / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Declaración pública de que un hombre ya no merece apoyo ni plataforma, a menudo usada de forma desproporcionada para acosar."
+  },
+  {
+    "patron_frase": "Cancelada",
+    "categoria": "Cultura de la Cancelación / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Declaración pública de que una mujer ya no merece apoyo ni plataforma, a menudo usada de forma desproporcionada para acosar."
+  },
+  {
+    "patron_frase": "Se nota que te abandonaron de chiquito",
+    "categoria": "Psicologización Barata / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto que utiliza un supuesto trauma infantil (abandono) para explicar y descalificar el comportamiento actual de una persona."
+  },
+  {
+    "patron_frase": "Creído",
+    "categoria": "Crítica de Actitud",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque a la autoconfianza de un hombre, etiquetándolo de arrogante para minar su seguridad."
+  },
+  {
+    "patron_frase": "Creída",
+    "categoria": "Crítica de Actitud",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque a la autoconfianza de una mujer, etiquetándola de arrogante para minar su seguridad."
+  },
+  {
+    "patron_frase": "Das vibras de incel",
+    "categoria": "Ataque Personal / Estigmatización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Asociar a un hombre con la subcultura 'incel' (célibe involuntario) para tildarlo de misógino y resentido."
+  },
+  {
+    "patron_frase": "Generación de cristal",
+    "categoria": "Edadismo / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Término peyorativo usado para descalificar a los jóvenes, acusándolos de ser demasiado frágiles u ofenderse con facilidad."
+  },
+  {
+    "patron_frase": "Te falta barrio",
+    "categoria": "Clasismo / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Variación de 'te falta calle', usada para invalidar la opinión de alguien por su supuesta falta de experiencia 'real' o de clase baja."
+  },
+  {
+    "patron_frase": "Ni regalado te acepto",
+    "categoria": "Crítica de Apariencia / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario humillante que expresa un rechazo físico extremo hacia un hombre, diseñado para destruir la autoestima."
+  },
+  {
+    "patron_frase": "Ni regalada te acepto",
+    "categoria": "Crítica de Apariencia / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario humillante que expresa un rechazo físico extremo hacia una mujer, diseñado para destruir la autoestima."
+  },
+  {
+    "patron_frase": "¿No tienes espejo en tu casa?",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Pregunta retórica para insinuar que la persona se ve ridícula o fea y que debería haberlo notado."
+  },
+  {
+    "patron_frase": "Se le subió la fama a la cabeza",
+    "categoria": "Crítica de Actitud / Envidia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para criticar a un creador que ha ganado seguidores, acusándolo de haber perdido la humildad."
+  },
+  {
+    "patron_frase": "Reportado, lince",
+    "categoria": "Jerga de Acoso / Ataque Coordinado",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase de nichos de internet (como Taringa) usada irónicamente para amenazar con reportar o 'funar' a alguien."
+  },
+  {
+    "patron_frase": "Despedido, maquinola",
+    "categoria": "Jerga de Acoso / Ataque Coordinado",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase de nichos de internet (como Taringa) usada irónicamente para amenazar con reportar o 'funar' a alguien."
+  },
+  {
+    "patron_frase": "No aportas nada a la sociedad",
+    "categoria": "Menosprecio / Silenciamiento",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Ataque existencial que busca hacer sentir a la persona que su trabajo, contenido y existencia carecen de valor."
+  },
+  {
+    "patron_frase": "Ya chole con lo mismo",
+    "categoria": "Descalificación de Contenido",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Expresión de hartazgo (común en México) para menospreciar a un creador que habla de un tema recurrente (ej. feminismo, política, etc.)."
+  },
+  {
+    "patron_frase": "Ojalá te cierren la cuenta",
+    "categoria": "Incitación al Odio / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Deseo explícito de censura y de que el creador pierda su plataforma y comunidad."
+  },
+  {
+    "patron_frase": "Te crees muy alternativo",
+    "categoria": "Burla por Intereses / Estereotipo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Burla hacia los gustos de un hombre (música, ropa, etc.) que se salen de la norma, tildándolo de pretencioso."
+  },
+  {
+    "patron_frase": "Te crees muy alternativa",
+    "categoria": "Burla por Intereses / Estereotipo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Burla hacia los gustos de una mujer (música, ropa, etc.) que se salen de la norma, tildándola de pretenciosa."
+  },
+  {
+    "patron_frase": "¿Es hombre o mujer?",
+    "categoria": "Transfobia / Burla",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Pregunta malintencionada en el perfil de una persona andrógina o trans para generar un debate odioso sobre su identidad."
+  },
+  {
+    "patron_frase": "El que no apoya no es de [país]",
+    "categoria": "Nacionalismo Tóxico / Chantaje",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Presión para apoyar a un compatriota en una competencia o debate, implicando que no hacerlo es una traición a la patria."
+  },
+  {
+    "patron_frase": "Viejo ridículo",
+    "categoria": "Edadismo (Ageism)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto directo que ataca la edad de un hombre, sugiriendo que su comportamiento es inapropiado para su generación."
+  },
+  {
+    "patron_frase": "Vieja ridícula",
+    "categoria": "Edadismo (Ageism) / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto directo que ataca la edad de una mujer, sugiriendo que su comportamiento es inapropiado para su generación, a menudo con un componente misógino."
+  },
+  {
+    "patron_frase": "Cállese, miado",
+    "categoria": "Insulto Degradante",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto vulgar y humillante dirigido a un hombre (común en ciertos contextos de gaming/streaming) sin más propósito que denigrar."
+  },
+  {
+    "patron_frase": "Cállese, miada",
+    "categoria": "Insulto Degradante",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto vulgar y humillante dirigido a una mujer (común en ciertos contextos de gaming/streaming) sin más propósito que denigrar."
+  },
+  {
+    "patron_frase": "Hasta aquí huele a progre",
+    "categoria": "Acoso Político / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario despectivo para señalar y ridiculizar ideas progresistas, a menudo en videos no relacionados con la política."
+  },
+  {
+    "patron_frase": "Seguro eres mantenido",
+    "categoria": "Clasismo / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación sin pruebas de que un hombre no trabaja y vive a costa de otros, para invalidar su opinión o estilo de vida."
+  },
+  {
+    "patron_frase": "Seguro eres mantenida",
+    "categoria": "Clasismo / Ataque Personal / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación sin pruebas de que una mujer no trabaja y vive a costa de otros, a menudo con un sesgo misógino, para invalidar su opinión o estilo de vida."
+  },
+  {
+    "patron_frase": "Vete a la verga",
+    "categoria": "Insulto Vulgar Directo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Uno de los insultos más comunes y directos, usado para expresar odio y rechazo de forma agresiva."
+  },
+  {
+    "patron_frase": "Ojalá te mueras",
+    "categoria": "Incitación al Suicidio / Deseo de Muerte",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "La forma más directa y grave de acoso, deseando explícitamente la muerte del creador."
+  },
+  {
+    "patron_frase": "Hazlo por los loles",
+    "categoria": "Incitación a Comportamiento Nocivo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Animar a alguien a hacer algo estúpido, peligroso o humillante justificándolo como una broma o por diversión."
+  },
+  {
+    "patron_frase": "Hazlo por las risas",
+    "categoria": "Incitación a Comportamiento Nocivo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Animar a alguien a hacer algo estúpido, peligroso o humillante justificándolo como una broma o por diversión."
+  },
+  {
+    "patron_frase": "vuelve a la cocina",
+    "categoria": "Misoginia / Sexismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario machista que busca relegar a la mujer a roles domésticos, invalidando su opinión o presencia en el espacio digital."
+  },
+  {
+    "patron_frase": "tenía que ser mujer",
+    "categoria": "Misoginia / Sexismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Generalización peyorativa que atribuye un error o una opinión negativa al género de la persona, reforzando estereotipos sexistas."
+  },
+  {
+    "patron_frase": "y la que soporte",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase usada para desestimar las críticas o sentimientos de otra persona, implicando que deben tolerar la situación sin quejarse."
+  },
+  {
+    "patron_frase": "ya siéntese, señora",
+    "categoria": "Edadismo (Ageism)",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar a alguien por su edad, sugiriendo que no pertenece a la plataforma o que sus ideas son anticuadas."
+  },
+  {
+    "patron_frase": "ya siéntese, señor",
+    "categoria": "Edadismo (Ageism)",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar a alguien por su edad, sugiriendo que no pertenece a la plataforma o que sus ideas son anticuadas."
+  },
+  {
+    "patron_frase": "das mil años de mala suerte",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque a la apariencia física de una persona, usando la superstición como una forma de insulto velado."
+  },
+  {
+    "patron_frase": "pareces enfermo",
+    "categoria": "Ableismo / Capacitismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Uso de condiciones de salud (físicas o mentales) o adicciones como insulto para denigrar la apariencia o el comportamiento de alguien."
+  },
+  {
+    "patron_frase": "tienes cara de drogado",
+    "categoria": "Ableismo / Capacitismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Uso de condiciones de salud (físicas o mentales) o adicciones como insulto para denigrar la apariencia o el comportamiento de alguien."
+  },
+  {
+    "patron_frase": "esa ropa es falsa",
+    "categoria": "Clasismo / Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Intento de humillar al creador señalando la supuesta falta de autenticidad o el bajo costo de su ropa o accesorios."
+  },
+  {
+    "patron_frase": "esa ropa es pirata",
+    "categoria": "Clasismo / Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Intento de humillar al creador señalando la supuesta falta de autenticidad o el bajo costo de su ropa o accesorios."
+  },
+  {
+    "patron_frase": "cállate, progre",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Descalificación de la opinión de una persona usando una etiqueta política peyorativa para silenciarla y evitar el debate."
+  },
+  {
+    "patron_frase": "cállate, facho",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Descalificación de la opinión de una persona usando una etiqueta política peyorativa para silenciarla y evitar el debate."
+  },
+  {
+    "patron_frase": "🏳‍🌈?",
+    "categoria": "Homofobia / Transfobia Codificada",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso de emojis para cuestionar de forma burlona o agresiva la orientación sexual o identidad de género, evitando filtros de moderación."
+  },
+  {
+    "patron_frase": "se nota que te falta calle",
+    "categoria": "Clasismo / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Crítica a la supuesta falta de experiencia de vida de una persona, a menudo asociada a su clase social, para invalidar su punto de vista."
+  },
+  {
+    "patron_frase": "ni que estuvieras tan bueno",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que busca minar la autoestima del creador, sugiriendo que no cumple con los estándares de belleza para tener cierta actitud."
+  },
+  {
+    "patron_frase": "ni que estuvieras tan buena",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que busca minar la autoestima del creador, sugiriendo que no cumple con los estándares de belleza para tener cierta actitud."
+  },
+  {
+    "patron_frase": "tu voz me irrita",
+    "categoria": "Ataque Personal",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Crítica directa a una característica intrínseca del creador, como su voz, con el único fin de herir o descalificar."
+  },
+  {
+    "patron_frase": "esto es bait, no pisen",
+    "categoria": "Desinformación / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Afirmar que el contenido es falso o exagerado ('bait') para desacreditar al creador y disuadir a otros de interactuar."
+  },
+  {
+    "patron_frase": "te crees mucho, ¿no?",
+    "categoria": "Crítica de Actitud",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario que juzga la confianza o el estilo del creador como arrogancia para hacerlo sentir mal consigo mismo."
+  },
+  {
+    "patron_frase": "mándame un saludo o me desuscribo",
+    "categoria": "Chantaje Emocional Leve",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Presión de bajo nivel donde un seguidor amenaza con retirar su apoyo si no recibe atención personalizada del creador."
+  },
+  {
+    "patron_frase": "¿Y el chiste se descarga aparte?",
+    "categoria": "Burla por Contenido",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario sarcástico utilizado en videos de humor para indicar que el contenido no es gracioso, buscando ridiculizar al creador."
+  },
+  {
+    "patron_frase": "Pasa tu user",
+    "categoria": "Doxing Leve / Invasión de Espacio",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Petición insistente de información de otras plataformas que, aunque no sea una amenaza directa, puede llevar a acoso en otros espacios."
+  },
+  {
+    "patron_frase": "Flaco, come algo",
+    "categoria": "Body Shaming en Comentarios",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario no solicitado sobre la delgadez de una persona, disfrazado de falsa preocupación para criticar su cuerpo."
+  },
+  {
+    "patron_frase": "Flaca, come algo",
+    "categoria": "Body Shaming en Comentarios",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario no solicitado sobre la delgadez de una persona, disfrazado de falsa preocupación para criticar su cuerpo."
+  },
+  {
+    "patron_frase": "Se te ven los dientes chuecos",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalamiento de un rasgo físico específico con la intención de avergonzar o disminuir la confianza del creador."
+  },
+  {
+    "patron_frase": "¿Quién te preguntó?",
+    "categoria": "Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario hostil que busca invalidar la opinión o la simple existencia del contenido de un creador, sugiriendo que es irrelevante."
+  },
+  {
+    "patron_frase": "haciendo stitch para reírme de ti",
+    "categoria": "Stitch / Duet de Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso de las funciones de la plataforma para humillar públicamente al creador original."
+  },
+  {
+    "patron_frase": "miren a este payaso",
+    "categoria": "Stitch / Duet de Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Título o comentario en un dúo o stitch con la intención de ridiculizar."
+  },
+  {
+    "patron_frase": "deberías comer menos",
+    "categoria": "Body Shaming en Comentarios",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Crítica no solicitada sobre el cuerpo y el peso de una persona."
+  },
+  {
+    "patron_frase": "se te ve la panza",
+    "categoria": "Body Shaming en Comentarios",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalamiento de partes del cuerpo con intención de avergonzar."
+  },
+  {
+    "patron_frase": "mucho filtro, muéstrate como eres",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificación de la apariencia del creador, insinuando que es falsa."
+  },
+  {
+    "patron_frase": "haz el reto o eres un cobarde",
+    "categoria": "Acoso por Desafío (Challenge)",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Presión social para realizar un desafío que puede ser peligroso o humillante."
+  },
+  {
+    "patron_frase": "si no lo haces te funamos",
+    "categoria": "Acoso por Desafío (Challenge)",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Amenaza de ataque coordinado (funa) si no se cumple con una demanda."
+  },
+  {
+    "patron_frase": "seguro ni conoces su primera canción",
+    "categoria": "Gatekeeping de Fandom",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Intento de excluir a alguien de una comunidad o fandom cuestionando su legitimidad como fan."
+  },
+  {
+    "patron_frase": "fan de moda",
+    "categoria": "Gatekeeping de Fandom",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificativo para invalidar la opinión o presencia de alguien en una comunidad."
+  },
+  {
+    "patron_frase": "vamos todos a reportarle la cuenta",
+    "categoria": "Ataque Coordinado / Funa",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Llamado a la acción para censurar o eliminar la cuenta de un usuario de forma maliciosa."
+  },
+  {
+    "patron_frase": "denuncien por spam",
+    "categoria": "Ataque Coordinado / Funa",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Uso indebido de las herramientas de reporte para perjudicar a un creador."
+  },
+  {
+    "patron_frase": "eso no te pasó, solo buscas atención",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Negar la experiencia de la víctima, acusándola de mentir para ganar visibilidad."
+  },
+  {
+    "patron_frase": "deja el drama",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Minimizar los sentimientos o la situación de una persona, tildándola de exagerada."
+  },
+  {
+    "patron_frase": "qué rica te ves bailando así",
+    "categoria": "Acoso Sexual en Comentarios",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario de naturaleza sexual no solicitado que cosifica al creador."
+  },
+  {
+    "patron_frase": "pasa pack",
+    "categoria": "Acoso Sexual Directo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Solicitud explícita de contenido íntimo o desnudos."
+  },
+  {
+    "patron_frase": "un bailecito para mí, guapa",
+    "categoria": "Acoso Sexual en Comentarios",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Trato condescendiente y sexualizado hacia la creadora."
+  },
+  {
+    "patron_frase": "me dio cringe tu video",
+    "categoria": "Burla por Contenido \"Cringe\"",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Uso del término 'cringe' (vergüenza ajena) para descalificar el contenido y al creador."
+  },
+  {
+    "patron_frase": "borra esto por favor, qué vergüenza",
+    "categoria": "Burla por Contenido \"Cringe\"",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario humillante que busca avergonzar al creador por su video."
+  },
+  {
+    "patron_frase": "sé dónde vives",
+    "categoria": "Doxing / Amenaza de Privacidad",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Amenaza directa que viola la privacidad y seguridad de la persona."
+  },
+  {
+    "patron_frase": "ya vi en qué colegio estudias",
+    "categoria": "Doxing / Amenaza de Privacidad",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insinuación de que se posee información personal para intimidar."
+  },
+  {
+    "patron_frase": "devuélvete a tu país",
+    "categoria": "Racismo / Xenofobia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario de odio dirigido a la nacionalidad o etnia de una persona."
+  },
+  {
+    "patron_frase": "🐒",
+    "categoria": "Racismo / Xenofobia Codiﬁcada",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Uso de 'dog whistles' o símbolos para expresar odio sin ser detectado por filtros automáticos."
+  },
+  {
+    "patron_frase": "eres NPC",
+    "categoria": "Deshumanización",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Término usado para describir a alguien como un 'personaje no jugador', sin pensamientos propios, para invalidar sus opiniones."
+  },
+  {
+    "patron_frase": "obvio es bait",
+    "categoria": "Desinformación / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar a un creador de generar contenido falso ('bait' o cebo) para conseguir interacciones."
+  },
+  {
+    "patron_frase": "mándame saludos o te dejo de seguir",
+    "categoria": "Chantaje Emocional Leve",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Presión de bajo nivel para obtener una respuesta del creador."
+  },
+  {
+    "patron_frase": "nadie te preguntó",
+    "categoria": "Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario que busca callar la opinión de alguien de forma despectiva."
+  },
+  {
+    "patron_frase": "seguro eres de barrio pobre",
+    "categoria": "Clasismo / Discriminación Socioeconómica",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso del origen geográfico o socioeconómico como un insulto para menospreciar a una persona."
+  },
+  {
+    "patron_frase": "seguro eres de ciudad pobre",
+    "categoria": "Clasismo / Discriminación Socioeconómica",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso del origen geográfico o socioeconómico como un insulto para menospreciar a una persona."
+  },
+  {
+    "patron_frase": "por eso nadie te quiere",
+    "categoria": "Ataque Personal / Aislamiento Social",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Ataque directo a la autoestima, buscando hacer sentir a la persona que está sola o que es universalmente rechazada."
+  },
+  {
+    "patron_frase": "hablas como si supieras",
+    "categoria": "Gatekeeping Intelectual / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Intento de descalificar la opinión de alguien insinuando que no tiene el conocimiento o la autoridad para hablar sobre un tema."
+  },
+  {
+    "patron_frase": "esa ropa no es para tu tipo de cuerpo",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Crítica directa sobre cómo la ropa le queda a una persona, imponiendo estándares de belleza y avergonzando por el tipo de cuerpo."
+  },
+  {
+    "patron_frase": "ya quémate",
+    "categoria": "Acoso / Incitación al Odio",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Término del argot digital para 'exponerte' o 'arruinar tu reputación'. Es una amenaza de funa o de revelar información comprometedora."
+  },
+  {
+    "patron_frase": "se nota que no tienes papá",
+    "categoria": "Ataque Personal / Psicologización Barata",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario ofensivo que usa la ausencia de una figura paterna como un insulto para explicar el comportamiento o la personalidad de alguien."
+  },
+  {
+    "patron_frase": "no te proyectes",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso de un término psicológico ('proyección') de forma incorrecta para desestimar los argumentos o sentimientos de alguien, acusándolo de atribuir sus propios defectos a otros."
+  },
+  {
+    "patron_frase": "cringe que seas adulto y hagas esto",
+    "categoria": "Edadismo (Ageism) / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a una persona por participar en tendencias o actividades consideradas 'juveniles', avergonzándola por su edad."
+  },
+  {
+    "patron_frase": "se te nota lo ardido",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificar una crítica o queja legítima atribuyéndola a la envidia o el resentimiento ('ardor')."
+  },
+  {
+    "patron_frase": "se te nota lo ardida",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificar una crítica o queja legítima atribuyéndola a la envidia o el resentimiento ('ardor')."
+  },
+  {
+    "patron_frase": "💀",
+    "categoria": "Burla / Reacción Despectiva",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Usado para reaccionar a algo que se considera vergonzoso, patético o 'cringe', con la intención de burlarse del creador."
+  },
+  {
+    "patron_frase": "ni con un palo te toco",
+    "categoria": "Acoso / Crítica de Apariencia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Expresión despectiva y humillante para indicar un profundo rechazo físico hacia la persona."
+  },
+  {
+    "patron_frase": "seguro votaste por",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Usar la afiliación política (real o supuesta) como un insulto o para invalidar completamente a la persona y sus opiniones."
+  },
+  {
+    "patron_frase": "qué necesidad de mostrar tanto",
+    "categoria": "Slut-shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Juzgar la forma de vestir del creador, especialmente si es mujer, insinuando que es inapropiada o provocativa para avergonzarla."
+  },
+  {
+    "patron_frase": "típico de los de tu país",
+    "categoria": "Racismo / Xenofobia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Generalización negativa y estereotipada basada en la nacionalidad de una persona para atacar su comportamiento o ideas."
+  },
+  {
+    "patron_frase": "deja de hacerte la víctima",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusar a alguien que expresa dolor, denuncia un abuso o comparte una experiencia negativa de estar manipulando para obtener simpatía."
+  },
+  {
+    "patron_frase": "¿Y el papá de la criatura?",
+    "categoria": "Misoginia / Acoso",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario dirigido a madres solteras para avergonzarlas o cuestionar su vida personal, a menudo en contextos no relacionados."
+  },
+  {
+    "patron_frase": "bájale a tu filtro de progre",
+    "categoria": "Acoso Político / Silenciamiento",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Forma despectiva de decirle a alguien que sus ideas progresistas son una pose o un 'filtro' que distorsiona la realidad."
+  },
+  {
+    "patron_frase": "das vibras de",
+    "categoria": "Ataque Personal / Estigmatización",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Asociar al creador con un personaje de ficción o real conocido por sus rasgos negativos para insultarlo de forma indirecta."
+  },
+  {
+    "patron_frase": "¿No te cansas de llamar la atención?",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que busca avergonzar al creador, implicando que todo su contenido es un intento desesperado por obtener visibilidad."
+  },
+  {
+    "patron_frase": "aprende a hablar",
+    "categoria": "Xenofobia / Discriminación Lingüística",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Ataque al acento, dialecto o forma de hablar de una persona, a menudo con connotaciones xenófobas o clasistas."
+  },
+  {
+    "patron_frase": "te falta humildad",
+    "categoria": "Crítica de Actitud",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Juzgar la seguridad o el éxito de un creador como una falta de humildad para minar su confianza."
+  },
+  {
+    "patron_frase": "esto ya lo hizo",
+    "categoria": "Descalificación de Contenido",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Comentario para restar originalidad o mérito al video, comparándolo con el de otro creador más popular."
+  },
+  {
+    "patron_frase": "¿No tienes nada mejor que hacer?",
+    "categoria": "Silenciamiento / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Pregunta retórica para insinuar que el contenido del creador es una pérdida de tiempo y carece de valor."
+  },
+  {
+    "patron_frase": "se ve que te pagan por decir eso",
+    "categoria": "Desinformación / Acusación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusar sin pruebas a un creador de recibir dinero por expresar una opinión, para desacreditar su postura como falsa o comprada."
+  },
+  {
+    "patron_frase": "Ok, boomer",
+    "categoria": "Edadismo (Ageism) / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase usada para desestimar la opinión de una persona mayor (de la generación Baby Boomer), considerándola anticuada o irrelevante."
+  },
+  {
+    "patron_frase": "No es hate, es una crítica constructiva",
+    "categoria": "Insulto Velado / Gaslighting Leve",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase usada como prefacio para un insulto o una crítica no solicitada, intentando evadir la responsabilidad y hacer que la víctima se sienta obligada a aceptarla."
+  },
+  {
+    "patron_frase": "¿Y la que ordeñe?",
+    "categoria": "Misoginia / Burla Clasista",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Variación de 'y la que soporte' con una connotación clasista y misógina, burlándose de las mujeres y asociándolas a trabajos rurales de forma despectiva."
+  },
+  {
+    "patron_frase": "🤡",
+    "categoria": "Burla / Ridiculización",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Usado para señalar que la opinión o el video de alguien es ridículo, estúpido o que la persona está 'haciendo el payaso'."
+  },
+  {
+    "patron_frase": "Se nota que no tienes hijos",
+    "categoria": "Invalidación de Experiencia / Acoso Familiar",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar la opinión de una persona (generalmente sobre crianza o temas sociales), asumiendo que su falta de hijos la invalida."
+  },
+  {
+    "patron_frase": "Te falta leer más",
+    "categoria": "Gatekeeping Intelectual / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario condescendiente que busca descalificar un argumento insinuando que la otra persona es ignorante."
+  },
+  {
+    "patron_frase": "Mientras tú haces tiktoks, otros triunfamos",
+    "categoria": "Menosprecio / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario para humillar al creador, menospreciando su actividad en redes y comparándola con un supuesto 'éxito' propio."
+  },
+  {
+    "patron_frase": "¿Te hiciste algo en la cara?",
+    "categoria": "Crítica de Apariencia Velada",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Pregunta pasivo-agresiva que insinúa que la persona se ha sometido a un procedimiento estético, buscando señalar un cambio como artificial."
+  },
+  {
+    "patron_frase": "Mujer tenía que ser al volante",
+    "categoria": "Misoginia / Estereotipo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario sexista que atribuye un error de conducción (real o imaginario) al género de la persona."
+  },
+  {
+    "patron_frase": "Se nota que te lavaron el cerebro",
+    "categoria": "Acoso Político / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación de que la persona no tiene pensamiento propio y ha sido adoctrinada, usada para desestimar sus opiniones políticas o sociales."
+  },
+  {
+    "patron_frase": "Sudaca",
+    "categoria": "Racismo / Xenofobia",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Término despectivo y racista, principalmente usado en España, para referirse de forma peyorativa a los sudamericanos."
+  },
+  {
+    "patron_frase": "Whitexican",
+    "categoria": "Clasismo Inverso / Estereotipo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término para criticar a una persona de clase alta, a menudo acusándola de estar desconectada de la realidad, aunque puede usarse para descalificar su opinión."
+  },
+  {
+    "patron_frase": "Pituco",
+    "categoria": "Clasismo Inverso / Estereotipo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término (común en Perú y otros países andinos) para criticar a una persona de clase alta, a menudo acusándola de estar desconectada de la realidad o ser pretenciosa."
+  },
+  {
+    "patron_frase": "Fresa",
+    "categoria": "Clasismo Inverso / Estereotipo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término (común en México) para criticar a una persona de clase alta, a menudo acusándola de ser superficial y tener un acento particular."
+  },
+  {
+    "patron_frase": "Te dejaron en la friendzone por bueno",
+    "categoria": "Ataque a la Masculinidad / Misoginia Velada",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que refuerza la idea tóxica de que a las mujeres no les gustan los 'hombres buenos', invalidando las decisiones de las mujeres y la amabilidad del hombre."
+  },
+  {
+    "patron_frase": "Seguro eres terraplanista",
+    "categoria": "Acoso Intelectual / Estigmatización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Asociar a una persona con un movimiento conspiranoico o anticiencia para desacreditar su inteligencia y cualquier argumento que presente."
+  },
+  {
+    "patron_frase": "Seguro eres antivacunas",
+    "categoria": "Acoso Intelectual / Estigmatización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Asociar a una persona con un movimiento conspiranoico o anticiencia para desacreditar su inteligencia y cualquier argumento que presente."
+  },
+  {
+    "patron_frase": "Eso no es arte de verdad",
+    "categoria": "Gatekeeping Artístico / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para descalificar la obra de un artista (músico, pintor, etc.) por no ajustarse a los cánones o gustos del que comenta."
+  },
+  {
+    "patron_frase": "Estás muy flaco, te falta gym",
+    "categoria": "Body Shaming / Presión Estética Masculina",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Crítica no solicitada al cuerpo de un hombre delgado, presionándolo para que se ajuste a un ideal de masculinidad musculosa."
+  },
+  {
+    "patron_frase": "Ya te tengo ubicado",
+    "categoria": "Doxing / Amenaza de Privacidad",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Afirmación directa de que se conoce la localización de la persona, una amenaza grave a su seguridad física."
+  },
+  {
+    "patron_frase": "Ya te tengo ubicada",
+    "categoria": "Doxing / Amenaza de Privacidad",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Afirmación directa de que se conoce la localización de la persona, una amenaza grave a su seguridad física."
+  },
+  {
+    "patron_frase": "A mí no me engañas, eres gay",
+    "categoria": "Outing / Acoso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Intento de exponer forzosamente la orientación sexual (real o supuesta) de una persona sin su consentimiento."
+  },
+  {
+    "patron_frase": "Pobrecito, cree que tiene la razón",
+    "categoria": "Condescendencia / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario paternalista que trata la opinión del otro como un error infantil, sin debatir el argumento."
+  },
+  {
+    "patron_frase": "Se te nota el hambre",
+    "categoria": "Acoso Sexual / Slut-shaming",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario vulgar que acusa a la persona de estar sexualmente desesperada, a menudo como respuesta a una foto o baile."
+  },
+  {
+    "patron_frase": "Te falta Dios",
+    "categoria": "Acoso Religioso",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que diagnostica los problemas o ideas de una persona como una falta de fe, buscando imponer una visión religiosa."
+  },
+  {
+    "patron_frase": "¿No te da vergüenza ser así a tu edad?",
+    "categoria": "Edadismo (Ageism) / Humillación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Ataque que combina la edad y la vergüenza para criticar el comportamiento, la ropa o los gustos de una persona."
+  },
+  {
+    "patron_frase": "Ya duérmete otro rato",
+    "categoria": "Burla / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para insinuar que lo que dijo la persona es tan absurdo o estúpido que debe estar medio dormida."
+  },
+  {
+    "patron_frase": "NPC con skin de progre",
+    "categoria": "Deshumanización / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Variación de 'NPC', añadiendo un 'skin' (apariencia) para burlarse no solo de sus ideas sino también de su estilo o apariencia."
+  },
+  {
+    "patron_frase": "No te queda",
+    "categoria": "Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario corto y tajante sobre la ropa o el estilo de alguien, con la única intención de minar su confianza."
+  },
+  {
+    "patron_frase": "Tu perfil dice todo de ti",
+    "categoria": "Estigmatización / Juicio Rápido",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que pretende haber descifrado toda la personalidad de alguien basándose en su perfil, usualmente de forma negativa."
+  },
+  {
+    "patron_frase": "Borrego",
+    "categoria": "Acoso Político / Deshumanización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto para acusar a alguien de seguir a un líder o ideología política sin pensar, como parte de un rebaño."
+  },
+  {
+    "patron_frase": "Adoctrinado",
+    "categoria": "Acoso Político / Deshumanización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto para acusar a alguien de seguir a un líder o ideología política sin pensar, como parte de un rebaño."
+  },
+  {
+    "patron_frase": "💅",
+    "categoria": "Burla / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Usado para responder a un argumento con un tono de superioridad y sarcasmo, insinuando que la otra persona es dramática o básica."
+  },
+  {
+    "patron_frase": "Déjalo, está chiquito",
+    "categoria": "Condescendencia / Edadismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de invalidar un argumento tratándolo como un berrinche infantil que no merece una respuesta seria."
+  },
+  {
+    "patron_frase": "Déjala, está chiquita",
+    "categoria": "Condescendencia / Edadismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de invalidar un argumento tratándolo como un berrinche infantil que no merece una respuesta seria."
+  },
+  {
+    "patron_frase": "Se ve que nunca has trabajado de verdad",
+    "categoria": "Clasismo / Menosprecio Laboral",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Ataque a creadores de contenido o trabajadores digitales, insinuando que su trabajo no es 'real' ni requiere esfuerzo."
+  },
+  {
+    "patron_frase": "Escribe bien, por favor",
+    "categoria": "Discriminación Lingüística / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar un error ortográfico o gramatical para desviar la atención del argumento principal y humillar al autor."
+  },
+  {
+    "patron_frase": "No me imagino lo que sufren tus padres",
+    "categoria": "Ataque Personal / Acoso Familiar",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario extremadamente hiriente que implica que la existencia del creador es una fuente de sufrimiento para su familia."
+  },
+  {
+    "patron_frase": "Te ves mejor sin lentes",
+    "categoria": "Control de Apariencia / Insulto Velado",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Un 'consejo' no solicitado que en realidad critica la apariencia actual de la persona."
+  },
+  {
+    "patron_frase": "Te ves mejor sin maquillaje",
+    "categoria": "Control de Apariencia / Insulto Velado",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Un 'consejo' no solicitado que en realidad critica la apariencia actual de la persona, a menudo con una connotación misógina."
+  },
+  {
+    "patron_frase": "¿Quién te financia?",
+    "categoria": "Desinformación / Acusación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusación (típica en política) de que el creador recibe dinero de una entidad poderosa para promover una agenda, desacreditando su opinión."
+  },
+  {
+    "patron_frase": "Tú no eres mexicano",
+    "categoria": "Gatekeeping de Identidad",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Negarle a una persona su propia identidad cultural o étnica porque no cumple con los estereotipos del que acusa."
+  },
+  {
+    "patron_frase": "Milennial descubriendo el agua tibia",
+    "categoria": "Edadismo / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario sarcástico para ridiculizar a una persona de la generación Millennial, insinuando que está 'descubriendo' algo que ya todos sabían."
+  },
+  {
+    "patron_frase": "Lo dice el que tiene foto de anime",
+    "categoria": "Burla por Intereses / Ad Hominem",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Ataque ad hominem que intenta invalidar un argumento basándose en la foto de perfil del usuario."
+  },
+  {
+    "patron_frase": "Vete a terapia",
+    "categoria": "Estigmatización de Salud Mental",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso de la terapia como un insulto, sugiriendo que la persona tiene problemas mentales y por ende, su opinión no es válida."
+  },
+  {
+    "patron_frase": "Mucha pantalla y poco mundo",
+    "categoria": "Elitismo / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Crítica que insinúa que el creador pasa demasiado tiempo en internet y carece de experiencia en la vida 'real'."
+  },
+  {
+    "patron_frase": "Se nota el resentimiento social",
+    "categoria": "Clasismo / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Descalificar una crítica al sistema o a la desigualdad atribuyéndola a un simple 'resentimiento' personal del que habla."
+  },
+  {
+    "patron_frase": "Se ve que es hijo de papi y mami",
+    "categoria": "Clasismo / Descalificación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar a alguien de ser un 'niño rico' para invalidar sus logros o su opinión, atribuyendo todo a la ayuda de sus padres."
+  },
+  {
+    "patron_frase": "Se ve que es hija de papi y mami",
+    "categoria": "Clasismo / Descalificación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar a alguien de ser una 'niña rica' para invalidar sus logros o su opinión, atribuyendo todo a la ayuda de sus padres."
+  },
+  {
+    "patron_frase": "Esa seguro es cuenta falsa",
+    "categoria": "Descalificación / Acusación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Intento de invalidar un perfil o una opinión acusándolo de ser un bot o un troll sin pruebas."
+  },
+  {
+    "patron_frase": "Das vibras de que hueles mal",
+    "categoria": "Ataque Personal / Humillación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto muy bajo y personal que ataca la supuesta higiene de alguien para generar repulsión."
+  },
+  {
+    "patron_frase": "Te falta calle, se nota que eres de Vitacura",
+    "categoria": "Clasismo / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Asociar a la persona con una zona residencial adinerada (ej. Vitacura en Chile) para invalidar su opinión por supuestamente carecer de 'calle' o experiencia real."
+  },
+  {
+    "patron_frase": "A las mujeres les gusta que las traten mal",
+    "categoria": "Misoginia / Justificación de Violencia",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Generalización misógina y peligrosa que justifica el maltrato hacia las mujeres, culpándolas de las dinámicas de abuso."
+  },
+  {
+    "patron_frase": "Estás en tu prime",
+    "categoria": "Edadismo / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario sarcástico dirigido a una persona mayor para burlarse de su apariencia, insinuando que está en su mejor momento cuando es evidente que ha envejecido."
+  },
+  {
+    "patron_frase": "Tuve que lavar mis ojos con cloro",
+    "categoria": "Burla / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Expresión exagerada para decir que el contenido o la apariencia de alguien es tan desagradable que necesita 'limpiarse la vista'."
+  },
+  {
+    "patron_frase": "Alguien no tuvo su café en la mañana",
+    "categoria": "Invalidación / Condescendencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para desestimar el enojo o la seriedad de alguien, atribuyéndolo a un simple mal humor matutino."
+  },
+  {
+    "patron_frase": "Seguro lo mantienes",
+    "categoria": "Misoginia Inversa / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario dirigido a una mujer en una relación para insinuar que su pareja masculina vive a costa de ella, atacando la masculinidad de él."
+  },
+  {
+    "patron_frase": "Silencio, minoría",
+    "categoria": "Discriminación / Silenciamiento",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario de odio para acallar a una persona que pertenece a un grupo minoritario (étnico, sexual, etc.)."
+  },
+  {
+    "patron_frase": "No te proyectes, psico",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Variación de 'no te proyectes', añadiendo 'psico' (de psicólogo) para burlarse de alguien que usa términos de salud mental."
+  },
+  {
+    "patron_frase": "Con ese pelo no te dan trabajo",
+    "categoria": "Discriminación Estética / Racismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Ataque a la apariencia, a menudo dirigido a personas con cabello afro o estilos no convencionales, vinculándolo a la falta de profesionalismo."
+  },
+  {
+    "patron_frase": "Hombres siendo hombres",
+    "categoria": "Sexismo / Generalización",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase usada para justificar o minimizar un comportamiento negativo de un hombre, normalizándolo como algo inherente a su género."
+  },
+  {
+    "patron_frase": "Das lástima",
+    "categoria": "Humillación / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Forma directa de expresar desprecio y hacer sentir a la otra persona patética o miserable."
+  },
+  {
+    "patron_frase": "Dime que eres géminis sin decirme que eres géminis",
+    "categoria": "Estereotipo / Burla",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Uso de la astrología para encasillar y criticar el comportamiento de una persona de forma pasivo-agresiva."
+  },
+  {
+    "patron_frase": "Se nota que te dolió",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para invalidar una respuesta defensiva o enojada, afirmando que el argumento del atacante 'dio en el clavo'."
+  },
+  {
+    "patron_frase": "Acomplejado",
+    "categoria": "Psicologización Barata / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Diagnosticar a alguien con un 'complejo' para invalidar sus acciones o críticas, como si todo lo que hiciera naciera de una inseguridad."
+  },
+  {
+    "patron_frase": "Acomplejada",
+    "categoria": "Psicologización Barata / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Diagnosticar a alguien con un 'complejo' para invalidar sus acciones o críticas, como si todo lo que hiciera naciera de una inseguridad."
+  },
+  {
+    "patron_frase": "El chiste viene por DLC?",
+    "categoria": "Burla por Contenido",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Variación de '¿se descarga aparte?', jerga de videojuegos para decir que el contenido de humor no es gracioso."
+  },
+  {
+    "patron_frase": "¿Estás bien en casa?",
+    "categoria": "Acoso / Insinuación de Abuso",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Pregunta pasivo-agresiva que insinúa que el comportamiento de la persona se debe a que sufre abuso doméstico, una forma cruel de ataque."
+  },
+  {
+    "patron_frase": "Feminazi",
+    "categoria": "Misoginia / Acoso Político",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Término de odio usado para deshumanizar y atacar a mujeres feministas, comparando su lucha por la igualdad con el genocidio nazi."
+  },
+  {
+    "patron_frase": "Tírate de un puente",
+    "categoria": "Incitación al Suicidio",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Orden directa y brutal que incita a la persona a quitarse la vida."
+  },
+  {
+    "patron_frase": "Ya madura",
+    "categoria": "Edadismo / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Orden para descalificar un comportamiento o gusto, considerándolo infantil e impropio de la edad de la persona."
+  },
+  {
+    "patron_frase": "Te ves cansado",
+    "categoria": "Crítica de Apariencia Velada",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario que, bajo una falsa preocupación, señala que la persona tiene mal aspecto (ojeras, etc.)."
+  },
+  {
+    "patron_frase": "Te ves cansada",
+    "categoria": "Crítica de Apariencia Velada",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario que, bajo una falsa preocupación, señala que la persona tiene mal aspecto (ojeras, etc.)."
+  },
+  {
+    "patron_frase": "Fan de Taylor Swift, tenía que ser",
+    "categoria": "Burla por Intereses / Estereotipo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificar a una persona y su opinión basándose en el artista o la música que le gusta, usando estereotipos asociados al fandom."
+  },
+  {
+    "patron_frase": "Seguro hueles a pachulí",
+    "categoria": "Acoso Político / Estereotipo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Burla dirigida a personas con ideología progresista o hippie, usando un estereotipo olfativo para ridiculizarlos."
+  },
+  {
+    "patron_frase": "Estás canceladísimo",
+    "categoria": "Acoso / Amenaza de Funa",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Declaración agresiva que no solo expresa desaprobación sino que participa activamente en un intento de 'cancelación'."
+  },
+  {
+    "patron_frase": "Estás canceladísima",
+    "categoria": "Acoso / Amenaza de Funa",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Declaración agresiva que no solo expresa desaprobación sino que participa activamente en un intento de 'cancelación'."
+  },
+  {
+    "patron_frase": "Qué intenso",
+    "categoria": "Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Término para descalificar a alguien que muestra pasión o enojo por un tema, tildándolo de exagerado."
+  },
+  {
+    "patron_frase": "Qué intensa",
+    "categoria": "Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Término para descalificar a alguien que muestra pasión o enojo por un tema, tildándolo de exagerado."
+  },
+  {
+    "patron_frase": "No todos los hombres",
+    "categoria": "Misoginia / Invalidación (Derailing)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase usada para desviar una conversación sobre violencia o problemas sistémicos que afectan a las mujeres, recentrando el debate en los hombres que 'no son así'."
+  },
+  {
+    "patron_frase": "¿Y el anillo pa' cuándo?",
+    "categoria": "Presión Social / Misoginia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Pregunta invasiva, generalmente a mujeres en relaciones largas, que las presiona para que se casen."
+  },
+  {
+    "patron_frase": "Esto en mis tiempos no pasaba",
+    "categoria": "Edadismo / Nostalgia Tóxica",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario de una persona mayor para criticar las costumbres o ideas actuales, idealizando el pasado."
+  },
+  {
+    "patron_frase": "Y la que ordeñe",
+    "categoria": "Misoginia / Burla Clasista",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Variación de 'y la que soporte', usada para burlarse de mujeres con un insulto clasista que las reduce a roles rurales de forma despectiva."
+  },
+  {
+    "patron_frase": "Y la que cocine",
+    "categoria": "Misoginia / Burla Clasista",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Variación de 'y la que soporte', usada para burlarse de mujeres con un insulto clasista que las reduce a roles domésticos de forma despectiva."
+  },
+  {
+    "patron_frase": "🤡",
+    "categoria": "Burla Masiva / Ridiculización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Spam del emoji de payaso para inundar los comentarios y ridiculizar al creador de forma masiva."
+  },
+  {
+    "patron_frase": "Silencio, estás guapo",
+    "categoria": "Cosificación / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de invalidar la opinión de un hombre atractivo, implicando que su único valor es su apariencia y que no debería hablar."
+  },
+  {
+    "patron_frase": "Silencio, estás guapa",
+    "categoria": "Cosificación / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de invalidar la opinión de una mujer atractiva, implicando que su único valor es su apariencia y que no debería hablar."
+  },
+  {
+    "patron_frase": "Se nota que no tienes calle",
+    "categoria": "Clasismo / Elitismo",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Variación de 'te falta calle', usada para invalidar a alguien por su supuesta falta de experiencia en entornos 'duros' o de clase baja."
+  },
+  {
+    "patron_frase": "Te arde ver a otros triunfar",
+    "categoria": "Invalidación / Envidia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar a alguien de envidia para desestimar una crítica legítima hacia una persona con éxito o poder."
+  },
+  {
+    "patron_frase": "Mándame foto de tus pies",
+    "categoria": "Acoso Sexual / Fetichismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Petición no solicitada de fotos de partes específicas del cuerpo, a menudo fetichista y siempre invasiva."
+  },
+  {
+    "patron_frase": "Toca pasto",
+    "categoria": "Menosprecio / Burla Digital",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Comentario para insinuar que una persona pasa demasiado tiempo en internet y está desconectada de la 'realidad'."
+  },
+  {
+    "patron_frase": "Touch grass",
+    "categoria": "Menosprecio / Burla Digital",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Versión en inglés de 'toca pasto', usada para insinuar que una persona pasa demasiado tiempo en internet y está desconectada de la 'realidad'."
+  },
+  {
+    "patron_frase": "Skill issue",
+    "categoria": "Acoso en Gaming / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Jerga de videojuegos para descalificar a alguien, atribuyendo cualquier queja o fracaso a su supuesta falta de habilidad."
+  },
+  {
+    "patron_frase": "Cope",
+    "categoria": "Burla / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término de la jerga de internet (cope = lidia con ello) para burlarse de la frustración o el enojo de alguien."
+  },
+  {
+    "patron_frase": "Seethe",
+    "categoria": "Burla / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término de la jerga de internet (seethe = hierve de rabia) para burlarse de la frustración o el enojo de alguien."
+  },
+  {
+    "patron_frase": "Mald",
+    "categoria": "Burla / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término de la jerga de internet (mald = más enojado) para burlarse de la frustración o el enojo de alguien."
+  },
+  {
+    "patron_frase": "Tremendo L",
+    "categoria": "Burla / Humillación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Jerga para decir que alguien ha 'perdido' (Loss) un debate o ha quedado en ridículo."
+  },
+  {
+    "patron_frase": "You took the L",
+    "categoria": "Burla / Humillación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Jerga para decir que alguien ha 'perdido' (Loss) un debate o ha quedado en ridículo."
+  },
+  {
+    "patron_frase": "Glazing",
+    "categoria": "Burla / Ataque a la Masculinidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término vulgar para acusar a alguien de adular excesivamente a otra persona (un creador, un famoso) de forma servil."
+  },
+  {
+    "patron_frase": "Dickriding",
+    "categoria": "Burla / Ataque a la Masculinidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término vulgar para acusar a alguien de adular excesivamente a otra persona (un creador, un famoso) de forma servil."
+  },
+  {
+    "patron_frase": "Ya cállese, señora",
+    "categoria": "Edadismo / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Forma agresiva y despectiva de silenciar a una mujer, combinando el desprecio por su edad y su género."
+  },
+  {
+    "patron_frase": "Whitexican llorando",
+    "categoria": "Clasismo / Racismo Inverso",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario para burlarse de los problemas o quejas de una persona blanca y de clase alta, considerándolos triviales."
+  },
+  {
+    "patron_frase": "Te falta barrio, rey",
+    "categoria": "Clasismo / Condescendencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma paternalista de decir 'te falta calle', usando 'rey' de forma sarcástica para remarcar la supuesta ingenuidad."
+  },
+  {
+    "patron_frase": "Te falta barrio, reina",
+    "categoria": "Clasismo / Condescendencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma paternalista de decir 'te falta calle', usando 'reina' de forma sarcástica para remarcar la supuesta ingenuidad."
+  },
+  {
+    "patron_frase": "No es hate, es mi opinión",
+    "categoria": "Insulto Velado / Gaslighting Leve",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Justificación para expresar un comentario hiriente, evadiendo la responsabilidad al enmarcarlo como una simple 'opinión'."
+  },
+  {
+    "patron_frase": "¿Estás en tus días?",
+    "categoria": "Misoginia / Invalidación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Pregunta para invalidar las emociones de una mujer, atribuyéndolas a su ciclo menstrual."
+  },
+  {
+    "patron_frase": "Se nota que te domina tu mujer",
+    "categoria": "Ataque a la Masculinidad",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto a un hombre en una relación, sugiriendo que es 'débil' o que ha perdido su masculinidad por respetar a su pareja."
+  },
+  {
+    "patron_frase": "Esa ropa es de Shein",
+    "categoria": "Clasismo / Crítica de Apariencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Señalar la marca de ropa (si es económica) para intentar avergonzar al creador por su nivel socioeconómico."
+  },
+  {
+    "patron_frase": "¿No hay hombres en tu casa?",
+    "categoria": "Misoginia / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insinuación de que una mujer es de cierta manera (usualmente negativa) por la falta de una figura masculina que la 'controle'."
+  },
+  {
+    "patron_frase": "Huele a progre resentido",
+    "categoria": "Acoso Político / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Atribuir una opinión política a un resentimiento personal para descalificarla sin debatirla."
+  },
+  {
+    "patron_frase": "Huele a facho resentido",
+    "categoria": "Acoso Político / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Atribuir una opinión política a un resentimiento personal para descalificarla sin debatirla."
+  },
+  {
+    "patron_frase": "Típico de los de tu signo",
+    "categoria": "Estereotipo / Burla",
+    "nivel_alerta": 1,
+    "contexto_explicacion": "Generalización basada en la astrología para criticar o encasillar el comportamiento de alguien de forma simplista."
+  },
+  {
+    "patron_frase": "Luego no te quejes si te asaltan",
+    "categoria": "Amenaza Velada / Culpar a la Víctima",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Advertencia que culpa a la víctima por adelantado de las posibles consecuencias negativas de sus acciones (ej. 'luego no te quejes si te asaltan por mostrar eso')."
+  },
+  {
+    "patron_frase": "Te crees la última Coca-Cola del desierto",
+    "categoria": "Crítica de Actitud / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Expresión para acusar a alguien de ser arrogante o de sentirse demasiado especial."
+  },
+  {
+    "patron_frase": "Se te nota lo urgido",
+    "categoria": "Acoso Sexual / Slut-shaming",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusación de que un hombre está desesperado por atención sexual, usada para avergonzarlo."
+  },
+  {
+    "patron_frase": "Se te nota lo urgida",
+    "categoria": "Acoso Sexual / Slut-shaming",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusación de que una mujer está desesperada por atención sexual, usada para avergonzarla."
+  },
+  {
+    "patron_frase": "Seguro eres de universidad pública",
+    "categoria": "Clasismo / Elitismo Intelectual",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Usar el estereotipo de una universidad pública para atacar o descalificar a una persona."
+  },
+  {
+    "patron_frase": "Seguro eres de universidad privada",
+    "categoria": "Clasismo / Elitismo Intelectual",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Usar el estereotipo de una universidad privada para atacar o descalificar a una persona."
+  },
+  {
+    "patron_frase": "Ya te exhibiste solo",
+    "categoria": "Burla / Humillación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase para indicar que alguien ha quedado en ridículo por sus propias palabras o acciones."
+  },
+  {
+    "patron_frase": "Ya te exhibiste sola",
+    "categoria": "Burla / Humillación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Frase para indicar que alguien ha quedado en ridículo por sus propias palabras o acciones."
+  },
+  {
+    "patron_frase": "Beta",
+    "categoria": "Ataque a la Masculinidad / Ideología 'Red Pill'",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término de la manosfera para degradar a hombres que no encajan en el ideal 'alfa', considerándolos sumisos."
+  },
+  {
+    "patron_frase": "Proveedor",
+    "categoria": "Ataque a la Masculinidad / Ideología 'Red Pill'",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Término de la manosfera para degradar a hombres que no encajan en el ideal 'alfa', considerándolos meros proveedores económicos."
+  },
+  {
+    "patron_frase": "Histeria femenina",
+    "categoria": "Misoginia / Patologización",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Término anticuado y sexista para descalificar las emociones intensas de una mujer como una enfermedad o un desorden irracional."
+  },
+  {
+    "patron_frase": "¿Y la dieta?",
+    "categoria": "Body Shaming (Gordofobia)",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario no solicitado y ofensivo sobre el cuerpo de una persona gorda."
+  },
+  {
+    "patron_frase": "Te falta ver más box",
+    "categoria": "Ataque a la Masculinidad / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase usada para insinuar que un hombre es débil o poco masculino porque no entiende o no le gustan los deportes de contacto."
+  },
+  {
+    "patron_frase": "Eso es adoctrinamiento",
+    "categoria": "Acoso Político / Pánico Moral",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar al contenido (educativo, LGTBIQ+, feminista) de ser un intento de 'lavar el cerebro' a la audiencia."
+  },
+  {
+    "patron_frase": "Te falta humildad",
+    "categoria": "Crítica de Actitud",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Juzgar la seguridad de alguien como arrogancia para hacerlo sentir mal."
+  },
+  {
+    "patron_frase": "¿Y quién te preguntó?",
+    "categoria": "Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Versión más agresiva de la original, usada en hilos de comentarios para invalidar una opinión que interrumpe."
+  },
+  {
+    "patron_frase": "Se ve que te arde el sol en la nuca",
+    "categoria": "Clasismo / Racismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Expresión clasista y racista para insinuar que alguien es de clase trabajadora (que trabaja al sol) y, por lo tanto, su opinión no es válida."
+  },
+  {
+    "patron_frase": "Mándame un audio diciendo mi nombre",
+    "categoria": "Acoso / Invasión de Espacio",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Petición que, aunque parece inofensiva, busca una interacción forzada y a menudo tiene connotaciones de fetiche."
+  },
+  {
+    "patron_frase": "Estás para un palo",
+    "categoria": "Cosificación / Acoso Sexual Directo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Reducción de una persona a un acto sexual, una forma de acoso verbal extremadamente vulgar."
+  },
+  {
+    "patron_frase": "Qué necesidad de ser tan polémico",
+    "categoria": "Invalidación / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a alguien por expresar una opinión que genera debate, pidiéndole implícitamente que se autocensure para no 'causar problemas'."
+  },
+  {
+    "patron_frase": "Qué necesidad de ser tan polémica",
+    "categoria": "Invalidación / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a alguien por expresar una opinión que genera debate, pidiéndole implícitamente que se autocensure para no 'causar problemas'."
+  },
+  {
+    "patron_frase": "Se te ven las estrías",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalar características corporales completamente normales como si fueran defectos vergonzosos."
+  },
+  {
+    "patron_frase": "Se te ve la celulitis",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalar características corporales completamente normales como si fueran defectos vergonzosos."
+  },
+  {
+    "patron_frase": "Esa música es para nacos",
+    "categoria": "Burla por Intereses / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Descalificar los gustos musicales de alguien asociándolos con un grupo social o una característica negativa."
+  },
+  {
+    "patron_frase": "Cállate, prieto",
+    "categoria": "Racismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insulto racista y violento, usando un término despectivo para el color de piel."
+  },
+  {
+    "patron_frase": "Cállate, prieta",
+    "categoria": "Racismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insulto racista y violento, usando un término despectivo para el color de piel."
+  },
+  {
+    "patron_frase": "No sabes ni escribir",
+    "categoria": "Discriminación Lingüística / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar un error ortográfico para invalidar el argumento de fondo y humillar al autor."
+  },
+  {
+    "patron_frase": "Te ves mejor callado",
+    "categoria": "Invalidación / Violencia Simbólica",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que niega el derecho a la expresión de una persona, afirmando que su silencio es más valioso que su voz."
+  },
+  {
+    "patron_frase": "Te ves mejor callada",
+    "categoria": "Invalidación / Violencia Simbólica",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario que niega el derecho a la expresión de una persona, afirmando que su silencio es más valioso que su voz."
+  },
+  {
+    "patron_frase": "¿No tienes amigos que te digan?",
+    "categoria": "Aislamiento Social / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insinuar que la persona hace el ridículo y que su falta de amigos es la razón por la que nadie se lo advierte."
+  },
+  {
+    "patron_frase": "El que se enoja pierde",
+    "categoria": "Invalidación / Gaslighting Leve",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase para 'ganar' una discusión invalidando la reacción emocional legítima del otro."
+  },
+  {
+    "patron_frase": "Das vibras de que traicionas",
+    "categoria": "Ataque Personal / Estigmatización",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación infundada sobre el carácter de una persona, diseñada para generar desconfianza."
+  },
+  {
+    "patron_frase": "Seguro eres el ex ardido",
+    "categoria": "Invalidación / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Desestimar una crítica o denuncia (especialmente si es hacia una persona en una nueva relación) atribuyéndola a un ex resentido."
+  },
+  {
+    "patron_frase": "Seguro eres la ex ardida",
+    "categoria": "Invalidación / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Desestimar una crítica o denuncia (especialmente si es hacia una persona en una nueva relación) atribuyéndola a una ex resentida."
+  },
+  {
+    "patron_frase": "Dime que eres virgen sin decirme que eres virgen",
+    "categoria": "Ataque a la Masculinidad / Slut-shaming Inverso",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Burla que asocia la falta de experiencia sexual (real o supuesta) con la ingenuidad o la torpeza social."
+  },
+  {
+    "patron_frase": "Se te bota la canica",
+    "categoria": "Estigmatización de Salud Mental",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Expresión coloquial para decir que alguien está 'loco' o es irracional, usada para descalificar."
+  },
+  {
+    "patron_frase": "Pobrecito, no le da el cerebro",
+    "categoria": "Condescendencia / Acoso Intelectual",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto directo a la inteligencia de alguien, tratándolo con una lástima fingida."
+  },
+  {
+    "patron_frase": "¿Y el título de psicólogo lo tienes?",
+    "categoria": "Gatekeeping Intelectual",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Exigir credenciales académicas para invalidar una opinión informada de alguien que no es un profesional en el campo."
+  },
+  {
+    "patron_frase": "De seguro votaste por Anaya",
+    "categoria": "Acoso Político",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Burlarse de alguien por su supuesta afiliación política, especialmente si su candidato perdió."
+  },
+  {
+    "patron_frase": "Te faltan cromosomas",
+    "categoria": "Ableismo / Capacitismo",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Insulto extremadamente ofensivo que se burla de condiciones genéticas como el Síndrome de Down."
+  },
+  {
+    "patron_frase": "Vete a hacer la limpieza",
+    "categoria": "Misoginia / Clasismo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Orden que busca relegar a una mujer a tareas domésticas, con un matiz clasista."
+  },
+  {
+    "patron_frase": "Hueles a envidia",
+    "categoria": "Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de desestimar una crítica atribuyéndola a la envidia."
+  },
+  {
+    "patron_frase": "Ni con un puntero láser te señalo",
+    "categoria": "Acoso / Crítica de Apariencia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Variación de 'ni con un palo te toco', para expresar un rechazo físico extremo."
+  },
+  {
+    "patron_frase": "Se nota que no has salido de tu pueblo",
+    "categoria": "Clasismo / Discriminación Geográfica",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Menospreciar a alguien por ser de una localidad pequeña, insinuando que es ignorante o cerrado de mente."
+  },
+  {
+    "patron_frase": "Tu envidia alimenta mi ego",
+    "categoria": "Crítica de Actitud / Narcisismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase usada para desestimar críticas, presuponiendo que todas provienen de la envidia."
+  },
+  {
+    "patron_frase": "Ya se va a poner a llorar",
+    "categoria": "Ataque a la Masculinidad / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Burla dirigida a un hombre para avergonzarlo por mostrar emociones que se consideran 'débiles'."
+  },
+  {
+    "patron_frase": "¿Cuánto te pagaron por decir eso?",
+    "categoria": "Desinformación / Acusación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusar a alguien de ser un 'vendido' para desacreditar su opinión como falsa o comprada."
+  },
+  {
+    "patron_frase": "Ok, zoomer",
+    "categoria": "Edadismo Inverso",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Término usado (a veces por generaciones mayores) para burlarse de las opiniones o actitudes de un joven de la Generación Z."
+  },
+  {
+    "patron_frase": "Te falta calle y te sobra Netflix",
+    "categoria": "Menosprecio / Burla Digital",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Crítica que opone la experiencia 'real' (calle) con el consumo de cultura pop (Netflix), insinuando que la persona vive en una fantasía."
+  },
+  {
+    "patron_frase": "La culpa no es tuya, sino de tus padres",
+    "categoria": "Acoso Familiar / Ataque Personal",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Culpar a la crianza de una persona por su comportamiento actual, un ataque indirecto a su familia."
+  },
+  {
+    "patron_frase": "No tienes ni donde caerte muerto",
+    "categoria": "Clasismo / Aporofobia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto cruel que se burla de la pobreza extrema o la falta de bienes de una persona."
+  },
+  {
+    "patron_frase": "No tienes ni donde caerte muerta",
+    "categoria": "Clasismo / Aporofobia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Insulto cruel que se burla de la pobreza extrema o la falta de bienes de una persona."
+  },
+  {
+    "patron_frase": "Se te ve la papada",
+    "categoria": "Body Shaming / Crítica de Apariencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Señalar una característica física con la intención de avergonzar."
+  },
+  {
+    "patron_frase": "Ya supéralo",
+    "categoria": "Invalidación / Gaslighting",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Orden para que alguien deje de hablar de un tema (a menudo un trauma o injusticia), minimizando su importancia."
+  },
+  {
+    "patron_frase": "El feminismo te pudrió la cabeza",
+    "categoria": "Misoginia / Acoso Político",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Acusar al feminismo de ser una ideología que 'daña' el pensamiento de las mujeres."
+  },
+  {
+    "patron_frase": "Qué ridículo te ves",
+    "categoria": "Humillación / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario directo para hacer que una persona se sienta avergonzada de sí misma."
+  },
+  {
+    "patron_frase": "Qué ridícula te ves",
+    "categoria": "Humillación / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario directo para hacer que una persona se sienta avergonzada de sí misma."
+  },
+  {
+    "patron_frase": "Te crees muy culto por usar esas palabras",
+    "categoria": "Elitismo Inverso / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a alguien por usar un vocabulario amplio, acusándolo de pretencioso para que simplifique su lenguaje."
+  },
+  {
+    "patron_frase": "Te crees muy culta por usar esas palabras",
+    "categoria": "Elitismo Inverso / Silenciamiento",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a alguien por usar un vocabulario amplio, acusándolo de pretencioso para que simplifique su lenguaje."
+  },
+  {
+    "patron_frase": "Das asco, pero del bueno",
+    "categoria": "Acoso Sexual Velado",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Frase que intenta disfrazar un comentario vulgar y cosificador como un cumplido 'callejero'."
+  },
+  {
+    "patron_frase": "Se nota que te hace falta sexo",
+    "categoria": "Acoso Sexual / Invalidación",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Atribuir el mal humor, las opiniones o la frustración de alguien a una supuesta falta de actividad sexual."
+  },
+  {
+    "patron_frase": "Todes",
+    "categoria": "Acoso / Transfobia / Anti-inclusión",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Uso sarcástico del lenguaje inclusivo para burlarse de las personas que lo usan y de las identidades no binarias."
+  },
+  {
+    "patron_frase": "¿Quién te lastimó tanto?",
+    "categoria": "Psicologización Barata / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insinuar que una opinión fuerte o una crítica proviene de un trauma personal no resuelto."
+  },
+  {
+    "patron_frase": "Te falta barrio para entender",
+    "categoria": "Clasismo / Gatekeeping de Experiencia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Excluir a alguien de una conversación o cultura por no tener un origen socioeconómico bajo."
+  },
+  {
+    "patron_frase": "Te queda grande el puesto",
+    "categoria": "Descalificación / Humillación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Decirle a alguien que no está a la altura de su rol, su fama o incluso su propio nombre."
+  },
+  {
+    "patron_frase": "Das vibras de estafador",
+    "categoria": "Ataque Personal / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación infundada basada en 'vibras' o intuición, buscando dañar la reputación de alguien."
+  },
+  {
+    "patron_frase": "Das vibras de estafadora",
+    "categoria": "Ataque Personal / Acusación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusación infundada basada en 'vibras' o intuición, buscando dañar la reputación de alguien."
+  },
+  {
+    "patron_frase": "No sabes de lo que hablas",
+    "categoria": "Silenciamiento / Gatekeeping Intelectual",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Negación rotunda de la validez del conocimiento del otro sin ofrecer un contraargumento."
+  },
+  {
+    "patron_frase": "Con esa cara, normal que pienses así",
+    "categoria": "Crítica de Apariencia / Ad Hominem",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Vincular una opinión con un supuesto defecto físico para invalidar ambas cosas."
+  },
+  {
+    "patron_frase": "El mundo no es como en tus libros",
+    "categoria": "Menosprecio / Invalidación",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar a alguien por tener una visión 'idealista' o 'académica' del mundo, presuponiendo que es ingenua."
+  },
+  {
+    "patron_frase": "Tu silencio te haría más interesante",
+    "categoria": "Violencia Simbólica / Silenciamiento",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Comentario pasivo-agresivo que sugiere que la persona pierde valor al expresar sus ideas."
+  },
+  {
+    "patron_frase": "Anda a llorar al cuartito",
+    "categoria": "Invalidación / Burla",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Expresión para mandar a alguien a 'llorar a otro lado', desestimando sus sentimientos como un berrinche."
+  },
+  {
+    "patron_frase": "Le falta un verano",
+    "categoria": "Edadismo / Acoso Intelectual",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma coloquial de decir que a alguien le falta madurez o inteligencia."
+  },
+  {
+    "patron_frase": "Le falta una primavera",
+    "categoria": "Edadismo / Acoso Intelectual",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma coloquial de decir que a alguien le falta madurez o inteligencia."
+  },
+  {
+    "patron_frase": "Ya vas a empezar con tu agenda",
+    "categoria": "Acoso Político / Pánico Moral",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Acusar a alguien de promover una 'agenda' (progre, LGTB, etc.) para descalificar su contenido como propaganda."
+  },
+  {
+    "patron_frase": "¿No te cansas de ser así?",
+    "categoria": "Ataque Personal / Humillación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Pregunta retórica que trata la personalidad del otro como un defecto agotador."
+  },
+  {
+    "patron_frase": "El que puede, puede; el que no, critica",
+    "categoria": "Invalidación / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase para desestimar cualquier crítica como un producto de la envidia o la incapacidad."
+  },
+  {
+    "patron_frase": "Se te nota lo acomplejado",
+    "categoria": "Psicologización Barata",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto que atribuye las acciones de alguien a un complejo de inferioridad."
+  },
+  {
+    "patron_frase": "Se te nota lo acomplejada",
+    "categoria": "Psicologización Barata",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Insulto que atribuye las acciones de alguien a un complejo de inferioridad."
+  },
+  {
+    "patron_frase": "Ese piercing no te va a dar de comer",
+    "categoria": "Crítica de Apariencia / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar las modificaciones corporales vinculándolas a un futuro fracaso profesional."
+  },
+  {
+    "patron_frase": "Ese tatuaje no te va a dar de comer",
+    "categoria": "Crítica de Apariencia / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Criticar las modificaciones corporales vinculándolas a un futuro fracaso profesional."
+  },
+  {
+    "patron_frase": "Cuidado, se te sale lo peruano",
+    "categoria": "Xenofobia / Estereotipo",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Señalar un comportamiento (usualmente negativo) como algo inherente a la nacionalidad de una persona."
+  },
+  {
+    "patron_frase": "Aprende a recibir críticas",
+    "categoria": "Gaslighting / Invalidación",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Decirle esto a alguien después de haberlo insultado, para hacerlo sentir que el problema es su reacción y no el ataque."
+  },
+  {
+    "patron_frase": "Gracias por participar",
+    "categoria": "Burla / Condescendencia",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma sarcástica de terminar una discusión, tratando al otro como un concursante que ha perdido."
+  },
+  {
+    "patron_frase": "Te falta calle y te sobra TikTok",
+    "categoria": "Menosprecio / Burla Digital",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Variación moderna que critica la supuesta falta de experiencia real en favor de la vida digital."
+  },
+  {
+    "patron_frase": "Qué bueno que no me casé contigo",
+    "categoria": "Ataque Personal (en contexto de exparejas)",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario diseñado para herir profundamente a una expareja, reafirmando que terminar la relación fue un acierto."
+  },
+  {
+    "patron_frase": "Das pereza",
+    "categoria": "Silenciamiento / Menosprecio",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma de cortar una interacción o debate, expresando que el otro es tan aburrido o predecible que no vale la pena el esfuerzo."
+  },
+  {
+    "patron_frase": "Seguro eres el raro del salón",
+    "categoria": "Aislamiento Social / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Estigmatizar a alguien, evocando dinámicas de bullying escolar para hacerlo sentir como un inadaptado."
+  },
+  {
+    "patron_frase": "Seguro eres la rara del salón",
+    "categoria": "Aislamiento Social / Burla",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Estigmatizar a alguien, evocando dinámicas de bullying escolar para hacerlo sentir como un inadaptado."
+  },
+  {
+    "patron_frase": "Te falta mundo, mi ciela",
+    "categoria": "Condescendencia / Elitismo",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Forma paternalista y burlona ('mi ciela') de invalidar a alguien por su supuesta falta de experiencia."
+  },
+  {
+    "patron_frase": "Esto con Franco no pasaba",
+    "categoria": "Apología de Dictadura / Acoso Político",
+    "nivel_alerta": 5,
+    "contexto_explicacion": "Frase usada para criticar problemas sociales actuales, idealizando y justificando una dictadura fascista."
+  },
+  {
+    "patron_frase": "Ya siéntese y teja, abuela",
+    "categoria": "Edadismo / Misoginia",
+    "nivel_alerta": 3,
+    "contexto_explicacion": "Versión más agresiva y específica para silenciar a una mujer mayor, ridiculizándola con un rol doméstico estereotipado."
+  },
+  {
+    "patron_frase": "Tu opinión no es un hecho",
+    "categoria": "Invalidación selectiva",
+    "nivel_alerta": 2,
+    "contexto_explicacion": "Frase que, aunque es lógicamente cierta, se usa a menudo para desestimar una opinión bien fundamentada sin ofrecer argumentos en contra."
+  },
+  {
+    "patron_frase": "Solo las mujeres visten de rosa",
+    "categoria": "Homofobia",
+    "nivel_alerta": 4,
+    "contexto_explicacion": "Comentario para invalidar la vestimenta de un hombre, especialmente trata de ofender la orientación sexual de este usuario."
+  }
+]

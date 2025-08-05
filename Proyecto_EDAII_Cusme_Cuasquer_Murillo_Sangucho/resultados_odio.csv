@@ -1,0 +1,151 @@
+ID,Mensaje de Entrada,Patrón Buscado,¿Detectado? (Sí/No),Posición(es),Algoritmo Usado,Comentario o Error
+1," 3 doritos después... ""Chicharito se disculpa"" 🤣🤣🤣🤣",IA-Negativo (99.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.74%
+2, No entiendo dónde está lo malo que según dice ??,IA-Negativo (99.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.76%
+3, ser lideradas por un hombre... jajajajaja. las mujeres valen y se valen x si mismas no necesitan ser lideradas x nadie por qué desde que nacieron son líderes. arriba las mujeres!!!!,IA-Negativo (81.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 81.19%
+4, Mi esposo dijo que comprendía el mensaje del Chicharito pero lo mandé a limpiar y se le pasó 🥰,IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.15%
+5, Una mujer de verdad estará de acuerdo contigo 🙏🏻🌻🫶🏻🥰,IA-Negativo (79.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 79.17%
+6, Y cuál es la polémica ?,IA-Negativo (97.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.60%
+7, Pero en que siglo vive este hombre?🫠,IA-Negativo (96.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.09%
+8, y jugar fútbol no te gusta?,IA-Negativo (98.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.34%
+9, Decídete mijo le tiras a todo menos a la portería,IA-Negativo (77.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 77.64%
+10," ""limpiando"" JAJAJAJAJAJAJAJAJA",IA-Negativo (99.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.47%
+11, Chicharito haciendo de todo menos metiendo goles ⚽️,IA-Negativo (81.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 81.62%
+12, Aprendan de Chicharito que tiene un matrimonio bien exitoso. 😂,IA-Negativo (99.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.26%
+13, no le veo lo malo? dónde está lo malo?,IA-Negativo (99.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.78%
+14," No ya enserió, que fue lo malo que dijo?🧐",IA-Negativo (99.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.75%
+15, yo soy mujer y no veo nada de malo en su mensaje estoy de acuerdo con el,IA-Negativo (75.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 75.07%
+16, weeeey pero DIJO LA VERDAD. DIOS MIO,IA-Negativo (99.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.95%
+17, Ora que nosotras somos responsables de sus masculinidades ahora 💀,IA-Negativo (82.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 82.12%
+18," No te preocupes si las mujeres estamos fracasando para ti , siempre esta la opcion d salir con hombres , ellos si t idolatran",IA-Negativo (97.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.34%
+19, neta x esto se enojan ? JAJAJAJAJAJA,IA-Negativo (90.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 90.01%
+20, Hay mijo traes puro sueño 😂,IA-Negativo (98.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.60%
+21, Se les cae el cabello y empiezan con sus cosas 😂,IA-Negativo (78.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 78.84%
+22, las mujeres de verdad sabemos que dijo solo la verdad.✨,IA-Negativo (92.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 92.82%
+23, honrar la masculinidad?,IA-Negativo (99.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.18%
+24, Y según tu las mujeres tenemos que estar en la casa limpiando???,IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.24%
+25, se imaginan cómo fue que planeó sentarse a grabar su reflexión del día? Jajsjajsja,IA-Negativo (86.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 86.18%
+26," Juega fútbol, que esperaban?",IA-Negativo (96.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.84%
+27, Hoy barrí y me sentí más femenina gracias chicharo 🙏,IA-Negativo (95.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 94.98%
+28," No gracias, no quiero que me lidere nadie🤙👍",IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.25%
+29, liderada por un hombre ?? no deberían ser un equipo??? 🫩🤌🏼🤌🏼🤌🏼,IA-Negativo (99.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.66%
+30, el jura que la rompió,IA-Negativo (91.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.93%
+31, Claro que las nuevas generaciones no están aptas para entender este mensaje.,IA-Negativo (86.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 86.09%
+32," alguien sabe el motivo del porqué dijo eso? osea, simplemente se levantó y dijo ""necesito decir esto""?😅",IA-Negativo (98.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.53%
+33, Pues la verdad no veo donde está la ofensa o discriminación a las mujeres.,IA-Negativo (97.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.71%
+34, el chicharito le tira a todos menos a la porteria,IA-Negativo (81.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 81.59%
+35, Interesante cuando mi esposo termine de lavar los platos se lo voy a poner para que nos riamos los dos.,IA-Negativo (89.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.28%
+36," las mujeres limpiamos, mantenemos, trabajamos, amamos, y ni así están satisfechos,",IA-Negativo (97.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.04%
+37, y meter goles no sabés??,IA-Negativo (98.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.68%
+38, Yo no me sentí ofendida. Tienen toda la razón.,IA-Negativo (98.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.80%
+39, Apoyo al Chicharito no a la sensura.,IA-Negativo (93.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 93.82%
+40, mentiras no dijo 👏🏽👏🏽👏🏽👏🏽👏🏽,IA-Negativo (98.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.74%
+41," Masculinidad? Si hay tantos niños creciendo sin padre, eso es ser muy MASCULINO🙄",IA-Negativo (97.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.41%
+42, muchos no están preparados para escuchar este mensaje solo los inteligentes lo van a entender el resto hará polémica que buen mensaje la verdad🏌🏾,IA-Negativo (97.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.88%
+43, es importante no dar tantos cabezazos al balón 💀,IA-Negativo (96.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.74%
+44, 💪 muy bien dicho Chicharito 💪 tu dices cosas chingonas,IA-Negativo (96.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.52%
+45, Fuimos muy duras con el temach,IA-Negativo (94.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 94.69%
+46," No veo la ofensa, hasta dónde iremos a llegar???",IA-Negativo (99.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.77%
+47, jajajaja y donde está la ofensa jajaaja ?,IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.22%
+48, Chicharito tirando a todos lados menos a la portería jajajajajajajajjajajajjajajajaja,IA-Negativo (94.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 94.47%
+49, Eso lo dice un hombre que no tiene energía masculina porque el que la tiene no necesita pedir nada,IA-Negativo (98.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.57%
+50, 1/2 bacardi y 5 cocas??,IA-Negativo (99.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.52%
+51, vine por que queria saber porque lo estan crucificando y no le veo nada de malo a su mensaje al contrario tiene razon somos responsables de educar par,IA-Negativo (89.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.73%
+52, En qué comento atacó alas mujeres como lo dicen la verdad la sociedad cada vez está más cerrada y no saben escuchar ...estoy de acuerdo contigo y Ami ninguna feminista me representa,IA-Negativo (96.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.11%
+53," Yo si entiendo tu concepto, están distorsionando el empoderamiento femenino. Pero la sociedad no está preparada para esta conversación 💬",IA-Negativo (89.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 88.96%
+54, Jajajaja Dios como destruir tu carrera en un video,IA-Negativo (94.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 94.09%
+55, Chicharito queriendo resolver todo menos sus problemas capilares 😂,IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.17%
+56, la cara de incomodidad de la gorra🥺,IA-Negativo (97.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.24%
+57, Que clase de Temach es este? JAJAJA,IA-Negativo (91.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.72%
+58," la verdad duele, es normal ver a tantas escribir...",IA-Negativo (96.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.04%
+59, A la gente no le gusta que le digan la verdad,IA-Negativo (98.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.33%
+60, Did he reallly just say that,IA-Negativo (98.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.94%
+61, Que dice que dice jajajajajajaaa,IA-Negativo (89.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.12%
+62, Gracias ahorita me pondré a barrer 🥰🙏,IA-Negativo (97.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.56%
+63," tiene la boca llena de razón,pero las feministas no estan preparadas para este mensaje!!",IA-Negativo (82.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 82.22%
+64, ese es tu ídolo? porque el mío si 💪,IA-Negativo (95.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.63%
+65, Que casualidad que todos los comentarios apoyándolo son de puros hombres jajaja,IA-Negativo (92.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 92.29%
+66, muajaja lo bueno que soy lesbiana,IA-Negativo (96.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.81%
+67," vivimos en una realidad donde si una mujer gana más qué un hombre, no tiene feminidad?",IA-Negativo (98.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.97%
+68," nos quieren ver limpiando, eso es felizidad?",IA-Negativo (98.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.67%
+69, Es fuerte pero es real aun que a muchos les duela 👏👏👏,IA-Negativo (84.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 84.89%
+70, Ay vv te metes en todo y no la metes en la portería,IA-Negativo (95.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.84%
+71," In all seriousness, what did he say wrong?",IA-Negativo (96.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.83%
+72, El chicharito haciendo de todo menos ser buen jugador 🫤💀,IA-Negativo (92.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 92.35%
+73," Wey tu ponte a tratar de salvar tu carrera, que está en decadencia desde que empezó 😭",IA-Negativo (96.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.49%
+74, pero que dijo de malo?🤨,IA-Negativo (98.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.71%
+75, yo ya tengo a mi chicharito en casa. soy LIDERADA por un hombre que vale oro🥰🥰.,IA-Negativo (92.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 92.72%
+76,-5 minutos despues JAJAJAJAJAJAJAJAJA,IA-Negativo (99.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.99%
+77," Debería dedicarse a otra cosa, su fuerte no es pensar.",IA-Negativo (98.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.54%
+78, Muchos dicen chicharito haciendo todo menos goles,IA-Negativo (78.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 78.02%
+79,Las hizo arderse. 🔥,IA-Negativo (96.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.24%
+80, Ponteee a jugar weyyyy,IA-Negativo (92.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 92.42%
+81, Y si la mujer es la que mantiene al hombre??,IA-Negativo (97.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.80%
+82, y lo malo? pq tanto hate a el?,IA-Negativo (99.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.86%
+83, Todas las feministas se prendieron 🤣🤣🤣🤣🤣,IA-Negativo (98.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.33%
+84, Chicharito dejo de tirar balones a la portería y comenzó a tirar factos.,IA-Negativo (95.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.55%
+85, Quién iba a pensar que El Chicharito era seguidor del Temach. 🙄,IA-Negativo (77.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 77.86%
+86, la pluma le da el toque,IA-Negativo (99.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.17%
+87," ""permitirse ser lideradas por un hombre"" JAJAJAJAJAJAJAJAJAJAJAJAJAJAAJJAJAJAJAJAJJAJAJAJJAJAJAJJAJAJAJJAJAJAJAJAJJAJAJAJAJJA",IA-Negativo (98.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.35%
+88," La sociedad no está lista para el mensaje de chicharito. Está tan quebrada y dañada, que solo podemos interpretar desde la condicion y la herida.",IA-Negativo (98.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.14%
+89," solo dice la verdad, el hombre es la cabeza de la familia, hoy en día somos las mujeres que cargamos con todas las responsabilidades por hombre tibios",IA-Negativo (76.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 76.02%
+90," Bueno, si tienen como mantener a esta reina cumplo con lo que dice este men 🤗",IA-Negativo (82.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 82.05%
+91, te apoyo chicharito quien no entienda que trabajen en sus carencias emocionales porque no hablas de lo material sino en la verdadera igualdad..,IA-Negativo (97.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.19%
+92, Llévense al chicharito y regresen a Ozzy 🥺,IA-Negativo (97.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.28%
+93, pues yo no le veo lo machista y discúlpenme kienes se sienten ofendidas pero el mensaje es claro le habla a los hombres también debemos aprender a desempeñar nuestro papel y kisas si el mundo mejore,IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.23%
+94, Que dijo de malo? No entiendo por qué tanto escándalo,IA-Negativo (99.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.30%
+95, Soy de esas mujeres que estamos de lado de Chicharito . Queremos la masculinidad en nuestra vida no hombres débiles y sumisos . Yo sí quiero compartir el cielo con un verdadero hombre !!,IA-Negativo (82.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 82.64%
+96, Limpiando !!! 😆😆😆😆😆😆,IA-Negativo (99.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.54%
+97, siiiii kiero ser una mantenida ya me cansé de trabajar,IA-Negativo (95.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.83%
+98," No dijo nada feo, creo que fue increíble ❤️",IA-Negativo (99.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.08%
+99,blindersxfr:,IA-Negativo (99.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.81%
+100, Él no dijo nada malo.,IA-Negativo (99.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.60%
+101,"Y que las mujeres no están por debajo, sino a nuestro lado, acompañando ese liderazgo",IA-Negativo (95.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.69%
+102, Y porque el que graba no hace nada 😳,IA-Negativo (97.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.16%
+103, Cuando ves a tantas dolidas en comentarios es que de verdad SI DIJO PUROS FACTOOOS,IA-Negativo (91.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.00%
+104, Por qué se ha normalizado que hablen?,IA-Negativo (93.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 93.87%
+105, volvió a su prime💀,IA-Negativo (81.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 81.28%
+106, vete a echar un sueño chicharo y sirve de algo que para la portería ya no,IA-Negativo (93.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 93.84%
+107, Solo escucharon limpiando y ya todas ofendidas 😂😂😂,IA-Negativo (96.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.49%
+108," Chicharito, SOS un héroe broh 💪",IA-Negativo (98.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.75%
+109, No le tengas miedo a ser pelón 😌,IA-Negativo (99.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.24%
+110, Pues no dijo nada mal !!! El problema es que no observan donde deben observar ni escuchar lo que deben escuchar,IA-Negativo (99.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.67%
+111," El chicharito en todos lados, menos metiendo goles 😍😍😍",IA-Negativo (78.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 78.83%
+112," tiene razón el.feminismo acabo con el hombre y familia la pareja , no dijo nada malo",IA-Negativo (97.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.27%
+113, El mundo no está preparado para este mensaje,IA-Negativo (90.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 90.56%
+114, pero este tío de que va JAJAJAJAJAJAJAJAJAJAJAJJAJJAJJA,IA-Negativo (75.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 75.39%
+115, Chicharito se quejan porque les pides que inviten la cena… critícalos a ellos,IA-Negativo (91.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.54%
+116," no le veo nada de malo...pedimos un hombre bueno, trabajador etc etc....y nosotras damos lo mismo?? yo no le veo nada de malo.",IA-Negativo (99.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.81%
+117, esas no eran las palabras wey,IA-Negativo (99.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.98%
+118," tiene razón Chicharito que es eso de querer parecerse a un hombre, yo soy feliz en mi rol de mujer de esposa y madre .",IA-Negativo (83.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 83.63%
+119, no pego como futbolista menos como consejero😅,IA-Negativo (89.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.65%
+120, Tantos idiomas y chicharito decidió hablar con la verdad 👏,IA-Negativo (95.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.57%
+121, Cuando tenía 10 años dije que el Chicharito era mi idolo y no me equivoqué 🫂,IA-Negativo (95.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.41%
+122, soy muy mujer y tienes toda la razón Chicharito te apoyo ... tanto el hombre como nosotras las mujeres tenemos que agarrar lo que a cada uno nos corresponde en pareja ✌️✌️,IA-Negativo (91.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.33%
+123, AJAJAJAJA NOS MENTABA LA MADRE,IA-Negativo (93.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 93.31%
+124," Es que como ya no la arma en el campo, tiene que buscar la manera en que hablen de él JAJJA",IA-Negativo (96.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.58%
+125, Soy mujer y no veo nada malo en lo que dice,IA-Negativo (89.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.17%
+126,chicharito ❌️brincos dieras ✔️,IA-Negativo (99.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.30%
+127, El chicharito x el temach 💜🗣️mis papis,IA-Negativo (89.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 89.84%
+128," Una sola palabra lo acabó (Para las haraganas) ""Limpia"". No pasa nada, Chicharito. Excelente mensaje. 👌🏽",IA-Negativo (99.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.36%
+129," que lastimas que no entienda el mensajes ,una cosa es la igualdad de género 😊 y otra su idea feminista 😌",IA-Negativo (97.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.55%
+130, Woooooooww 😳 duele hasta escucharlo,IA-Negativo (97.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.57%
+131, It pisses me off that he says this when he’s cheated constantly and turned into whatever he did,IA-Negativo (99.3%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.28%
+132, jajajajajajaja por esto lo funaron??? ajajjajaajaja es cierto que no todas las palabras fueron las más acertadas pero solo se atacaron por unas frases y no todo el mensaje completo 🤣🤣🤣🤣🤣,IA-Negativo (98.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.71%
+133, Chicharito para la comisión de cosas que no nos importan,IA-Negativo (78.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 78.84%
+134," no lo puedo creer, perdón por tener sueños y aspiraciones como mujer chicharito 😭😭 no se que me pasa, no se porque tengo interés y ambiciones, no podré dormir por haberte fallado 💔💔💔💔💔",IA-Negativo (99.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.96%
+135," No le tengas miedo a meter un gol, para que gane tu equipo ✨ Pero porfis, evita los golpes con la cabeza, ya te hicieron mucho daño. 😘",IA-Negativo (97.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.90%
+136," deja tú que el esté diciendo esas cosas, que incómodo pal que graba jajsjsja 💀💀💀",IA-Negativo (98.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.95%
+137, wey fluye 🥀,IA-Negativo (98.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.11%
+138," se debe de amar, cuidar, honrar. de ambas partes",IA-Negativo (79.6%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 79.62%
+139, Interesante.. a ti te debería de doler que no haz metido goles en mucho tiempo 😐,IA-Negativo (97.1%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.06%
+140, por qué se atacan yo entiendo el msjs que quiso dar el Chicharito,IA-Negativo (86.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 86.51%
+141," No veo lo malo de lo que dijo, tiene razón",IA-Negativo (98.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.18%
+142, ellas decían ningún millonario decía esas cosas 💀 Chicharito ✅ calladon de boca les dió,IA-Negativo (95.9%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 95.95%
+143, y dónde está lo malo q se supone q dijo🤔 para mí como mujer no m siento ofendida sino todo lo contrario 👏👏👏,IA-Negativo (98.5%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.45%
+144, Ese bato trae el Look del temach,IA-Negativo (97.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.78%
+145," Creo que fuimos muy crueles con el temach, salió otro peor",IA-Negativo (98.8%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 98.79%
+146, factos en la factoria 🗿,IA-Negativo (75.7%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 75.71%
+147, La cara de incomodidad de la camara🥺,IA-Negativo (97.2%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 97.24%
+148, se tomó muy enserio lo del profeta 😏,IA-Negativo (96.0%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 96.05%
+149," No dice mentira ni nada incorrecto, el detalle es que no tod@s están listos para hablar de esto. 🤷🏻‍♀️",IA-Negativo (99.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 99.41%
+150," Osea siento que tuvo buena intención, pero no supo cómo acomodar las palabras....",IA-Negativo (91.4%),Sí,0,IA (DistilBERT),Contenido negativo detectado por IA con confianza de 91.44%
